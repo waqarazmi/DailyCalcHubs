@@ -764,7 +764,7 @@
   <main class="container">
     <div class="tool-layout">
       <div>
-        <form id="incrementForm" onsubmit="event.preventDefault(); calculateIncrement();">
+        <form id="incrementForm" onsubmit="event.preventDefault(); calculateSalaryIncrement();">
         <section class="calc-card">
           <div class="calc-card-header">
             <div class="calc-card-title"><i class="fas fa-chart-line" style="color:#7c3aed;"></i> محاكي نسبة الزيادة والأثر المالي</div>
@@ -777,7 +777,7 @@
             <label class="form-label" for="currBasic">الراتب الأساسي الحالي (SAR)</label>
             <div class="input-with-addons">
               <span class="input-addon-badge">ر.س</span>
-              <input type="number" id="currBasic" class="calc-input" value="8000" min="0" step="250" placeholder="أدخل الراتب الأساسي" oninput="calculateIncrement()" dir="ltr" inputmode="decimal">
+              <input type="number" id="currBasic" class="calc-input" value="8000" min="0" step="250" placeholder="أدخل الراتب الأساسي" oninput="calculateSalaryIncrement()" dir="ltr" inputmode="decimal">
             </div>
             <div class="amount-chips-row">
               <button type="button" class="amount-chip-btn" onclick="setIncrementBasic(5000)">5,000 ر.س</button>
@@ -792,7 +792,7 @@
             <label class="form-label" for="currHousing">بدل السكن الحالي (SAR)</label>
             <div class="input-with-addons">
               <span class="input-addon-badge">ر.س</span>
-              <input type="number" id="currHousing" class="calc-input" value="2000" min="0" step="100" placeholder="أدخل بدل السكن" oninput="calculateIncrement()" dir="ltr" inputmode="decimal">
+              <input type="number" id="currHousing" class="calc-input" value="2000" min="0" step="100" placeholder="أدخل بدل السكن" oninput="calculateSalaryIncrement()" dir="ltr" inputmode="decimal">
             </div>
           </div>
 
@@ -800,7 +800,7 @@
             <label class="form-label" for="currTransport">بدل النقل الحالي (SAR)</label>
             <div class="input-with-addons">
               <span class="input-addon-badge">ر.س</span>
-              <input type="number" id="currTransport" class="calc-input" value="1000" min="0" step="100" placeholder="أدخل بدل النقل" oninput="calculateIncrement()" dir="ltr" inputmode="decimal">
+              <input type="number" id="currTransport" class="calc-input" value="1000" min="0" step="100" placeholder="أدخل بدل النقل" oninput="calculateSalaryIncrement()" dir="ltr" inputmode="decimal">
             </div>
           </div>
 
@@ -816,7 +816,7 @@
             <label class="form-label" for="incValue" id="incValueLabel">مقدار الزيادة المقترحة (%)</label>
             <div class="input-with-addons">
               <span class="input-addon-badge" id="incValueBadge">%</span>
-              <input type="number" id="incValue" class="calc-input" value="10" min="0" step="0.5" placeholder="أدخل النسبة أو المبلغ" oninput="calculateIncrement()" dir="ltr" inputmode="decimal">
+              <input type="number" id="incValue" class="calc-input" value="10" min="0" step="0.5" placeholder="أدخل النسبة أو المبلغ" oninput="calculateSalaryIncrement()" dir="ltr" inputmode="decimal">
             </div>
           </div>
 

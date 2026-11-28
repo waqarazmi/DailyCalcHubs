@@ -3115,6 +3115,7 @@
       let initTz = 'Asia/Riyadh';
       let initSource = 'default';
       let matchingKey = 'riyadh';
+      let isTranslationMissing = false;
 
       if (stored) {
         initLat = stored.lat;
@@ -3128,7 +3129,7 @@
         // Locality Protection: stored.label is authoritative for locality display
         const currentLang = IS_ARABIC ? 'ar' : 'en';
         let resolvedLabel = null;
-          let isTranslationMissing = false;
+          isTranslationMissing = false;
 
                       if (stored.lang !== currentLang) {
               stored.sourceTag = null;
