@@ -1,0 +1,5 @@
+$bytes = [System.IO.File]::ReadAllBytes("C:\Users\HP\.gemini\antigravity\scratch\DailyCalcHubs_Live\mobile-nav.js")
+$hasBOM = ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF)
+$rawText = [System.Text.Encoding]::UTF8.GetString($bytes)
+$hasCRLF = $rawText.Contains("`r`n")
+Write-Output ("mobile-nav.js -> hasBOM: " + $hasBOM + ", hasCRLF: " + $hasCRLF)

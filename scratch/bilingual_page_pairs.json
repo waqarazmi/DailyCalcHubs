@@ -1,0 +1,392 @@
+﻿[
+    {
+        "EnRel":  "404.html",
+        "EnUrl":  "",
+        "ArRel":  "MISSING",
+        "ArUrl":  "MISSING"
+    },
+    {
+        "EnRel":  "index.html",
+        "EnUrl":  "https://dailycalchubs.com/",
+        "ArRel":  "ar/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/"
+    },
+    {
+        "EnRel":  "about/index.html",
+        "EnUrl":  "https://dailycalchubs.com/about/",
+        "ArRel":  "ar/about/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/about/"
+    },
+    {
+        "EnRel":  "contact/index.html",
+        "EnUrl":  "https://dailycalchubs.com/contact/",
+        "ArRel":  "ar/contact/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/contact/"
+    },
+    {
+        "EnRel":  "disclaimer/index.html",
+        "EnUrl":  "https://dailycalchubs.com/disclaimer/",
+        "ArRel":  "ar/disclaimer/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/disclaimer/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/age-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/age-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/age-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/age-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/appliance-electricity-consumption/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/appliance-electricity-consumption/",
+        "ArRel":  "ar/everyday-smart-calculator/appliance-electricity-consumption/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/appliance-electricity-consumption/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/bmi-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/bmi-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/bmi-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/bmi-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/discount-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/discount-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/discount-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/discount-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/electricity-cost-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/electricity-cost-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/electricity-cost-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/electricity-cost-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/fuel-cost-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/fuel-cost-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/fuel-cost-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/fuel-cost-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/gpa-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/gpa-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/gpa-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/gpa-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/percentage-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/percentage-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/percentage-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/percentage-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/split-bill-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/split-bill-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/split-bill-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/split-bill-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/time-duration-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/time-duration-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/time-duration-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/time-duration-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/tip-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/tip-calculator/",
+        "ArRel":  "ar/everyday-smart-calculator/tip-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/tip-calculator/"
+    },
+    {
+        "EnRel":  "everyday-smart-calculator/unit-converter/index.html",
+        "EnUrl":  "https://dailycalchubs.com/everyday-smart-calculator/unit-converter/",
+        "ArRel":  "ar/everyday-smart-calculator/unit-converter/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/everyday-smart-calculator/unit-converter/"
+    },
+    {
+        "EnRel":  "guides/index.html",
+        "EnUrl":  "https://dailycalchubs.com/guides/",
+        "ArRel":  "ar/guides/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/guides/"
+    },
+    {
+        "EnRel":  "prayer-times/index.html",
+        "EnUrl":  "https://dailycalchubs.com/prayer-times/",
+        "ArRel":  "ar/prayer-times/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/prayer-times/"
+    },
+    {
+        "EnRel":  "privacy-policy/index.html",
+        "EnUrl":  "https://dailycalchubs.com/privacy-policy/",
+        "ArRel":  "ar/privacy-policy/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/privacy-policy/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/",
+        "ArRel":  "ar/saudi-iqama-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/dependent-fee/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/dependent-fee/",
+        "ArRel":  "ar/saudi-iqama-calculator/dependent-fee/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/dependent-fee/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/family-dependent-cost/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/family-dependent-cost/",
+        "ArRel":  "ar/saudi-iqama-calculator/family-dependent-cost/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/family-dependent-cost/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/iqama-cost/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/iqama-cost/",
+        "ArRel":  "ar/saudi-iqama-calculator/iqama-cost/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/iqama-cost/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/maktab-amal/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/maktab-amal/",
+        "ArRel":  "ar/saudi-iqama-calculator/maktab-amal/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/maktab-amal/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/renewal-fee/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/renewal-fee/",
+        "ArRel":  "ar/saudi-iqama-calculator/renewal-fee/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/renewal-fee/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/renewal-guide/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/renewal-guide/",
+        "ArRel":  "ar/saudi-iqama-calculator/renewal-guide/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/renewal-guide/"
+    },
+    {
+        "EnRel":  "saudi-iqama-calculator/work-permit/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-iqama-calculator/work-permit/",
+        "ArRel":  "ar/saudi-iqama-calculator/work-permit/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/work-permit/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/",
+        "ArRel":  "ar/saudi-remittance-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/live-sar-exchange-rate/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/live-sar-exchange-rate/",
+        "ArRel":  "ar/saudi-remittance-calculator/live-sar-exchange-rate/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/live-sar-exchange-rate/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/remittance-comparison/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/remittance-comparison/",
+        "ArRel":  "ar/saudi-remittance-calculator/remittance-comparison/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/remittance-comparison/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/remittance-fee/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/remittance-fee/",
+        "ArRel":  "ar/saudi-remittance-calculator/remittance-fee/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/remittance-fee/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-bdt/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-bdt/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-bdt/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-bdt/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-inr/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-inr/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-inr/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-inr/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-lkr/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-lkr/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-lkr/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-lkr/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-npr/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-npr/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-npr/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-npr/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-php/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-php/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-php/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-php/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/sar-to-pkr/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-pkr/",
+        "ArRel":  "ar/saudi-remittance-calculator/sar-to-pkr/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-pkr/"
+    },
+    {
+        "EnRel":  "saudi-remittance-calculator/saudi-to-india-remittance-guide/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-remittance-calculator/saudi-to-india-remittance-guide/",
+        "ArRel":  "ar/saudi-remittance-calculator/saudi-to-india-remittance-guide/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/saudi-to-india-remittance-guide/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/",
+        "ArRel":  "ar/saudi-salary-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/annual-salary/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/annual-salary/",
+        "ArRel":  "ar/saudi-salary-calculator/annual-salary/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/annual-salary/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/basic-salary/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/basic-salary/",
+        "ArRel":  "ar/saudi-salary-calculator/basic-salary/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/basic-salary/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/daily-salary/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/daily-salary/",
+        "ArRel":  "ar/saudi-salary-calculator/daily-salary/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/daily-salary/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/eosb/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/eosb/",
+        "ArRel":  "ar/saudi-salary-calculator/eosb/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/eosb/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/final-settlement/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/final-settlement/",
+        "ArRel":  "ar/saudi-salary-calculator/final-settlement/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/final-settlement/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/gosi-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/gosi-calculator/",
+        "ArRel":  "ar/saudi-salary-calculator/gosi-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/hourly-salary/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/hourly-salary/",
+        "ArRel":  "ar/saudi-salary-calculator/hourly-salary/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/hourly-salary/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/overtime/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/overtime/",
+        "ArRel":  "ar/saudi-salary-calculator/overtime/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/overtime/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/resignation-gratuity/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/resignation-gratuity/",
+        "ArRel":  "ar/saudi-salary-calculator/resignation-gratuity/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/resignation-gratuity/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/salary-allowances/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/salary-allowances/",
+        "ArRel":  "ar/saudi-salary-calculator/salary-allowances/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/salary-allowances/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/salary-increment/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/salary-increment/",
+        "ArRel":  "ar/saudi-salary-calculator/salary-increment/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/salary-increment/"
+    },
+    {
+        "EnRel":  "saudi-salary-calculator/take-home-salary/index.html",
+        "EnUrl":  "https://dailycalchubs.com/saudi-salary-calculator/take-home-salary/",
+        "ArRel":  "ar/saudi-salary-calculator/take-home-salary/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/saudi-salary-calculator/take-home-salary/"
+    },
+    {
+        "EnRel":  "shariah-sip-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/shariah-sip-calculator/",
+        "ArRel":  "ar/shariah-sip-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/shariah-sip-calculator/"
+    },
+    {
+        "EnRel":  "shariah-sip-calculator/lump-sum-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/shariah-sip-calculator/lump-sum-calculator/",
+        "ArRel":  "ar/shariah-sip-calculator/lump-sum-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/shariah-sip-calculator/lump-sum-calculator/"
+    },
+    {
+        "EnRel":  "shariah-sip-calculator/monthly-investment-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/shariah-sip-calculator/monthly-investment-calculator/",
+        "ArRel":  "ar/shariah-sip-calculator/monthly-investment-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/shariah-sip-calculator/monthly-investment-calculator/"
+    },
+    {
+        "EnRel":  "shariah-sip-calculator/sip-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/shariah-sip-calculator/sip-calculator/",
+        "ArRel":  "ar/shariah-sip-calculator/sip-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/shariah-sip-calculator/sip-calculator/"
+    },
+    {
+        "EnRel":  "shariah-sip-calculator/sip-goal-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/shariah-sip-calculator/sip-goal-calculator/",
+        "ArRel":  "ar/shariah-sip-calculator/sip-goal-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/shariah-sip-calculator/sip-goal-calculator/"
+    },
+    {
+        "EnRel":  "terms/index.html",
+        "EnUrl":  "https://dailycalchubs.com/terms/",
+        "ArRel":  "ar/terms/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/terms/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/",
+        "ArRel":  "ar/travel-booking-calculator/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/booking-cost/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/booking-cost/",
+        "ArRel":  "ar/travel-booking-calculator/booking-cost/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/booking-cost/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/expense-split/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/expense-split/",
+        "ArRel":  "ar/travel-booking-calculator/expense-split/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/expense-split/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/flight-cost/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/flight-cost/",
+        "ArRel":  "ar/travel-booking-calculator/flight-cost/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/flight-cost/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/hotel-cost/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/hotel-cost/",
+        "ArRel":  "ar/travel-booking-calculator/hotel-cost/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/hotel-cost/"
+    },
+    {
+        "EnRel":  "travel-booking-calculator/travel-budget/index.html",
+        "EnUrl":  "https://dailycalchubs.com/travel-booking-calculator/travel-budget/",
+        "ArRel":  "ar/travel-booking-calculator/travel-budget/index.html",
+        "ArUrl":  "https://dailycalchubs.com/ar/travel-booking-calculator/travel-budget/"
+    }
+]

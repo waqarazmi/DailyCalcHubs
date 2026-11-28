@@ -1,0 +1,257 @@
+﻿<USER_REQUEST>
+# DAILY CALCHUBS V3 â€” CURRENT CATEGORY HIGHLIGHT
+## BILINGUAL WEBSITE-WIDE NAVIGATION FORENSIC AUDIT
+
+### MODE
+**STRICT READ-ONLY AUDIT â€” NO IMPLEMENTATION**
+
+No HTML, CSS or JavaScript changes. No Git commit, push or deployment.
+
+## 1. OBJECTIVE
+
+Investigate the inconsistent visual behavior of the website's **Current Category navigation highlight**.
+
+The website owner has observed that on some Saudi Iqama calculator pages:
+- The current category highlight appears correctly.
+- On some pages it appears missing.
+- On some pages it may blink, disappear or behave inconsistently.
+
+It is not yet established whether this is an Iqama-specific defect or a wider shared-navigation issue.
+
+The purpose of this audit is to determine the actual root cause through repository inspection and live browser evidence.
+
+## 2. PRIMARY SCOPE â€” SAUDI IQAMA PAGES
+
+Inspect all relevant English and Arabic pages in the Saudi Iqama calculator category.
+
+Include:
+- English Saudi Iqama category hub.
+- Arabic Saudi Iqama category hub.
+- All English Iqama calculator pages where the Current Category navigation is present.
+- All corresponding Arabic pages where the Current Category navigation is present.
+
+Record the exact canonical URL and rendered navigation state for each applicable page.
+
+Do not assume that English and Arabic pages use identical route structures.
+
+## 3. SECONDARY SCOPE â€” OTHER CALCULATOR CATEGORIES
+
+Determine whether the same Current Category navigation issue occurs outside Saudi Iqama.
+
+Inspect all other relevant calculator/tool category hubs and their child calculator pages where the same navigation component or active-category mechanism is used.
+
+Include English and Arabic versions where available.
+
+The purpose is to establish:
+
+1. Whether the issue is limited to Saudi Iqama.
+2. Whether it affects specific other calculator categories.
+3. Whether it is present across the shared navigation component.
+4. Whether different pages use different route-matching or highlighting logic.
+
+Create an exact page inventory. Do not randomly sample pages and then claim complete site-wide coverage.
+
+If some pages cannot be tested, explicitly list them as unverified.
+
+## 4. EXACT VISUAL STATES TO INVESTIGATE
+
+Inspect the Current Category navigation component and its directly associated active states.
+
+Check:
+
+### A. Closed navigation state
+- Current Category button visibility.
+- Active background/highlight.
+- Active text and icon colors.
+- Border, underline or indicator, where present.
+- Whether the active state corresponds to the actual page category.
+
+### B. Open dropdown state
+- Current category heading.
+- Current page/category child link highlighting.
+- Active background and text colors.
+- Selected/current-page indicator.
+- Whether active highlighting remains visible while the dropdown is open.
+
+### C. State consistency
+- Does the highlight appear immediately on page load?
+- Does it appear only after a delay?
+- Does it disappear after clicking elsewhere?
+- Does it reappear after navigation or refresh?
+- Does the active state change unexpectedly?
+- Does it blink or flash repeatedly?
+- Is the issue reproducible or intermittent?
+
+Do not confuse an intentional hover/focus effect with the actual active-category state.
+
+## 5. BLINKING AND MISSING-HIGHLIGHT INVESTIGATION
+
+Identify whether the reported behavior is caused by:
+
+- Incorrect URL-to-category matching.
+- Missing or inconsistent category metadata.
+- JavaScript active-state initialization timing.
+- DOM updates or dynamically injected navigation.
+- CSS cascade or selector specificity.
+- Focus/hover styling overriding active styling.
+- Active class being removed or replaced.
+- Repeated state synchronization.
+- Page-load transitions or animations.
+- Another precisely identified technical cause.
+
+For possible blinking:
+- Capture the navigation state immediately after navigation.
+- Observe it after page initialization.
+- Observe it after navigation interactions.
+- Compare computed classes and styles across observations.
+- Determine whether the active state is actually toggling or simply being obscured by another visual state.
+
+Do not label it a blinking defect without evidence of repeated visual/state changes.
+
+## 6. SHARED JAVASCRIPT AND CSS INVESTIGATION
+
+Inspect the actual shared navigation architecture, including relevant files such as:
+
+- Navigation JavaScript.
+- Header/navigation component markup.
+- Shared `theme.css`.
+- Category metadata or route-mapping configuration.
+- Any dynamically injected Current Category button or dropdown.
+
+Inspect exact functions, selectors and state-management logic.
+
+Identify:
+- Which function determines the current category.
+- How the current URL is matched.
+- How English and Arabic routes are handled.
+- How the active class or attribute is applied.
+- Whether subsequent JavaScript or CSS overrides that state.
+- Whether any page-specific implementation differs from the shared component.
+
+Support findings with exact file paths, selectors, function names and line references.
+
+Do not assume that previously fixed header dropdown or About Us navigation issues are automatically related. Establish any relationship with evidence.
+
+## 7. THEME AND RESPONSIVE TESTING
+
+Test relevant pages in:
+
+**Light Mode**
+- Closed Current Category button.
+- Open category dropdown.
+- Active category/item state.
+- Hover/focus interaction.
+
+**Night Mode**
+- Same states.
+- Active highlight visibility.
+- Background/text contrast.
+- Any theme-specific disappearance or flickering.
+
+**Desktop:**
+1280 Ã— 800
+
+**Mobile:**
+390 Ã— 844
+
+For mobile, inspect the equivalent category/navigation interface if the desktop Current Category component is replaced by mobile navigation.
+
+Do not change mobile navigation during this audit.
+
+## 8. ROOT-CAUSE CLASSIFICATION
+
+Classify each observed issue separately:
+
+- CONFIRMED MISSING ACTIVE STATE.
+- CONFIRMED INTERMITTENT/BLINKING STATE.
+- CSS VISIBILITY/CONTRAST DEFECT.
+- URL/CATEGORY MATCHING DEFECT.
+- INITIALIZATION/TIMING DEFECT.
+- INTENTIONAL HOVER/FOCUS BEHAVIOR.
+- NO DEFECT FOUND.
+- UNVERIFIED.
+
+A single page may have more than one issue.
+
+Distinguish Iqama-specific problems from shared sitewide problems.
+
+## 9. STRICTLY PROTECTED AREAS
+
+This audit is limited to Current Category navigation behavior.
+
+Do not modify:
+- Calculator formulas or functionality.
+- Page content or wording.
+- Category names or category hierarchy.
+- Navigation labels or URLs.
+- Other header buttons or dropdowns unless they directly determine the Current Category state.
+- The previously fixed About Us navigation.
+- Mobile navigation logic.
+- Any calculator styling unrelated to the Current Category highlight.
+
+Do not assume that every navigation issue needs a design change.
+
+## 10. GIT AND CHANGE CONTROL
+
+Before starting:
+- Record current branch, HEAD and working-tree status.
+
+During the audit:
+- Do not edit HTML, CSS, JavaScript or configuration.
+- Do not create or modify tracked source files.
+- Keep temporary diagnostic scripts and screenshots outside tracked repository files.
+- Do not commit, push or deploy.
+
+At completion:
+- Verify zero source-code modifications.
+- Confirm the Git working tree remains clean.
+
+## 11. REQUIRED AUDIT REPORT
+
+Create:
+
+`V3_CURRENT_CATEGORY_HIGHLIGHT_WEBSITE_WIDE_AUDIT.md`
+
+Include:
+
+1. Executive summary.
+2. Exact technical architecture of Current Category navigation.
+3. Complete applicable English and Arabic page inventory.
+4. Saudi Iqama page-by-page results.
+5. Other calculator category page-by-page comparison.
+6. Missing-highlight findings.
+7. Blinking/intermittent-state findings.
+8. Light Mode and Night Mode results.
+9. Desktop and mobile results.
+10. Exact CSS/JavaScript/route-matching root causes.
+11. Identification of page-specific versus shared issues.
+12. Screenshots or browser evidence for confirmed defects.
+13. Minimal recommended correction for each confirmed issue.
+14. Potential regression impact on other categories.
+15. Pages or states that could not be verified.
+16. Git baseline and final clean-working-tree confirmation.
+17. Explicit confirmation that no website source files or live pages were modified.
+
+## 12. FINAL RECOMMENDATION
+
+Conclude with a clear determination:
+
+- Is the issue limited to Saudi Iqama?
+- Does it affect other calculator categories?
+- Is it caused by shared JavaScript, route matching, CSS or page-specific markup?
+- What is the smallest reliable correction?
+- Which exact pages would need changes if implementation is approved?
+
+Do not recommend a sitewide CSS change merely because one page has a defect.
+
+## FINAL INSTRUCTION
+
+This is a comprehensive but narrowly targeted **Current Category Highlight audit**.
+
+Investigate Saudi Iqama first, then compare the same navigation mechanism across all other relevant tool categories.
+
+**Do not implement any correction. Do not change navigation design or behavior. Deliver the evidence-based report and wait for the website owner's explicit approval.**
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-07T16:56:21+03:00.
+</ADDITIONAL_METADATA>

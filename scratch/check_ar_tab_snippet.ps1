@@ -1,0 +1,6 @@
+$raw = [System.IO.File]::ReadAllBytes('ar/about/index.html')
+$text = [System.Text.Encoding]::UTF8.GetString($raw)
+$idxTabAbout = $text.IndexOf('id="tab-about"')
+$u_alManassa = [System.Text.RegularExpressions.Regex]::Unescape("\u0639\u0646 \u0627\u0644\u0645\u0646\u0635\u0629")
+$snippet = ('<span class="mega-cat-tab-title">{0}</span>' -f $u_alManassa)
+Write-Output ("Contains title: {0}" -f $text.Contains($snippet))

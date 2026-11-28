@@ -1,0 +1,462 @@
+﻿{
+    "EN":  {
+               "Desktop_1440x900":  {
+                                        "Preparation":  {
+                                                            "viewport":  {
+                                                                             "width":  1440,
+                                                                             "height":  900
+                                                                         },
+                                                            "header":  {
+                                                                           "height":  71,
+                                                                           "position":  "sticky",
+                                                                           "zIndex":  "1000"
+                                                                       },
+                                                            "breadcrumbs":  {
+                                                                                "height":  46,
+                                                                                "position":  "sticky",
+                                                                                "top":  "71px",
+                                                                                "zIndex":  "990"
+                                                                            },
+                                                            "totalStickyHeight":  117,
+                                                            "scrollYAtSubmit":  598
+                                                        },
+                                        "Execution":  {
+                                                          "sampleCount":  19,
+                                                          "firstSample":  {
+                                                                              "t":  0,
+                                                                              "y":  598
+                                                                          },
+                                                          "lastSample":  {
+                                                                             "t":  363,
+                                                                             "y":  1041
+                                                                         },
+                                                          "totalScrollDurationMs":  363,
+                                                          "deltaY":  443,
+                                                          "startScrollY":  598,
+                                                          "finalScrollY":  1041,
+                                                          "maxPossibleScrollY":  1595,
+                                                          "documentHeight":  2495,
+                                                          "cardGeometry":  {
+                                                                               "height":  388,
+                                                                               "rectTop":  95,
+                                                                               "rectBottom":  483,
+                                                                               "visibleHeight":  388,
+                                                                               "percentVisible":  100,
+                                                                               "isTopClipped":  false,
+                                                                               "isBottomClipped":  false
+                                                                           },
+                                                          "stickyOverlap":  {
+                                                                                "headerBottom":  71,
+                                                                                "breadcrumbsBottom":  117,
+                                                                                "effectiveStickyBottom":  117,
+                                                                                "cardClearanceBelowHeader":  24,
+                                                                                "cardClearanceBelowBreadcrumbs":  -22,
+                                                                                "cardClearanceBelowEffectiveSticky":  -22,
+                                                                                "isCoveredByHeader":  false,
+                                                                                "isCoveredByBreadcrumbs":  true
+                                                                            }
+                                                      }
+                                    },
+               "Laptop_1280x800":  {
+                                       "Preparation":  {
+                                                           "viewport":  {
+                                                                            "width":  1280,
+                                                                            "height":  800
+                                                                        },
+                                                           "header":  {
+                                                                          "height":  71,
+                                                                          "position":  "sticky",
+                                                                          "zIndex":  "1000"
+                                                                      },
+                                                           "breadcrumbs":  {
+                                                                               "height":  46,
+                                                                               "position":  "sticky",
+                                                                               "top":  "71px",
+                                                                               "zIndex":  "990"
+                                                                           },
+                                                           "totalStickyHeight":  117,
+                                                           "scrollYAtSubmit":  648
+                                                       },
+                                       "Execution":  {
+                                                         "sampleCount":  1,
+                                                         "firstSample":  {
+                                                                             "t":  0,
+                                                                             "y":  648
+                                                                         },
+                                                         "lastSample":  {
+                                                                            "t":  0,
+                                                                            "y":  648
+                                                                        },
+                                                         "totalScrollDurationMs":  0,
+                                                         "deltaY":  0,
+                                                         "startScrollY":  648,
+                                                         "finalScrollY":  648,
+                                                         "maxPossibleScrollY":  1667,
+                                                         "documentHeight":  2467,
+                                                         "cardGeometry":  {
+                                                                              "height":  83,
+                                                                              "rectTop":  488,
+                                                                              "rectBottom":  571,
+                                                                              "visibleHeight":  83,
+                                                                              "percentVisible":  100,
+                                                                              "isTopClipped":  false,
+                                                                              "isBottomClipped":  false
+                                                                          },
+                                                         "stickyOverlap":  {
+                                                                               "headerBottom":  71,
+                                                                               "breadcrumbsBottom":  117,
+                                                                               "effectiveStickyBottom":  117,
+                                                                               "cardClearanceBelowHeader":  417,
+                                                                               "cardClearanceBelowBreadcrumbs":  371,
+                                                                               "cardClearanceBelowEffectiveSticky":  371,
+                                                                               "isCoveredByHeader":  false,
+                                                                               "isCoveredByBreadcrumbs":  false
+                                                                           }
+                                                     }
+                                   },
+               "Mobile_390x844":  {
+                                      "Preparation":  {
+                                                          "viewport":  {
+                                                                           "width":  390,
+                                                                           "height":  844
+                                                                       },
+                                                          "header":  {
+                                                                         "height":  71,
+                                                                         "position":  "sticky",
+                                                                         "zIndex":  "1000"
+                                                                     },
+                                                          "breadcrumbs":  {
+                                                                              "height":  46,
+                                                                              "position":  "sticky",
+                                                                              "top":  "71px",
+                                                                              "zIndex":  "990"
+                                                                          },
+                                                          "totalStickyHeight":  117,
+                                                          "scrollYAtSubmit":  2083
+                                                      },
+                                      "Execution":  {
+                                                        "sampleCount":  1,
+                                                        "firstSample":  {
+                                                                            "t":  0,
+                                                                            "y":  2083
+                                                                        },
+                                                        "lastSample":  {
+                                                                           "t":  0,
+                                                                           "y":  2083
+                                                                       },
+                                                        "totalScrollDurationMs":  0,
+                                                        "deltaY":  0,
+                                                        "startScrollY":  2083,
+                                                        "finalScrollY":  2083,
+                                                        "maxPossibleScrollY":  4220,
+                                                        "documentHeight":  5064,
+                                                        "cardGeometry":  {
+                                                                             "height":  83,
+                                                                             "rectTop":  509,
+                                                                             "rectBottom":  592,
+                                                                             "visibleHeight":  83,
+                                                                             "percentVisible":  100,
+                                                                             "isTopClipped":  false,
+                                                                             "isBottomClipped":  false
+                                                                         },
+                                                        "stickyOverlap":  {
+                                                                              "headerBottom":  71,
+                                                                              "breadcrumbsBottom":  117,
+                                                                              "effectiveStickyBottom":  117,
+                                                                              "cardClearanceBelowHeader":  438,
+                                                                              "cardClearanceBelowBreadcrumbs":  392,
+                                                                              "cardClearanceBelowEffectiveSticky":  392,
+                                                                              "isCoveredByHeader":  false,
+                                                                              "isCoveredByBreadcrumbs":  false
+                                                                          }
+                                                    }
+                                  },
+               "Mobile_375x667":  {
+                                      "Preparation":  {
+                                                          "viewport":  {
+                                                                           "width":  375,
+                                                                           "height":  667
+                                                                       },
+                                                          "header":  {
+                                                                         "height":  71,
+                                                                         "position":  "sticky",
+                                                                         "zIndex":  "1000"
+                                                                     },
+                                                          "breadcrumbs":  {
+                                                                              "height":  46,
+                                                                              "position":  "sticky",
+                                                                              "top":  "71px",
+                                                                              "zIndex":  "990"
+                                                                          },
+                                                          "totalStickyHeight":  117,
+                                                          "scrollYAtSubmit":  2213
+                                                      },
+                                      "Execution":  {
+                                                        "sampleCount":  1,
+                                                        "firstSample":  {
+                                                                            "t":  0,
+                                                                            "y":  2213
+                                                                        },
+                                                        "lastSample":  {
+                                                                           "t":  0,
+                                                                           "y":  2213
+                                                                       },
+                                                        "totalScrollDurationMs":  0,
+                                                        "deltaY":  0,
+                                                        "startScrollY":  2213,
+                                                        "finalScrollY":  2213,
+                                                        "maxPossibleScrollY":  4479,
+                                                        "documentHeight":  5146,
+                                                        "cardGeometry":  {
+                                                                             "height":  105,
+                                                                             "rectTop":  421,
+                                                                             "rectBottom":  526,
+                                                                             "visibleHeight":  105,
+                                                                             "percentVisible":  100,
+                                                                             "isTopClipped":  false,
+                                                                             "isBottomClipped":  false
+                                                                         },
+                                                        "stickyOverlap":  {
+                                                                              "headerBottom":  71,
+                                                                              "breadcrumbsBottom":  117,
+                                                                              "effectiveStickyBottom":  117,
+                                                                              "cardClearanceBelowHeader":  350,
+                                                                              "cardClearanceBelowBreadcrumbs":  304,
+                                                                              "cardClearanceBelowEffectiveSticky":  304,
+                                                                              "isCoveredByHeader":  false,
+                                                                              "isCoveredByBreadcrumbs":  false
+                                                                          }
+                                                    }
+                                  }
+           },
+    "AR":  {
+               "Desktop_1440x900":  {
+                                        "Preparation":  {
+                                                            "viewport":  {
+                                                                             "width":  1440,
+                                                                             "height":  900
+                                                                         },
+                                                            "header":  {
+                                                                           "height":  71,
+                                                                           "position":  "sticky",
+                                                                           "zIndex":  "1000"
+                                                                       },
+                                                            "breadcrumbs":  {
+                                                                                "height":  47,
+                                                                                "position":  "sticky",
+                                                                                "top":  "71px",
+                                                                                "zIndex":  "990"
+                                                                            },
+                                                            "totalStickyHeight":  118,
+                                                            "scrollYAtSubmit":  580
+                                                        },
+                                        "Execution":  {
+                                                          "sampleCount":  1,
+                                                          "firstSample":  {
+                                                                              "t":  0,
+                                                                              "y":  580
+                                                                          },
+                                                          "lastSample":  {
+                                                                             "t":  0,
+                                                                             "y":  580
+                                                                         },
+                                                          "totalScrollDurationMs":  0,
+                                                          "deltaY":  0,
+                                                          "startScrollY":  580,
+                                                          "finalScrollY":  580,
+                                                          "maxPossibleScrollY":  1451,
+                                                          "documentHeight":  2351,
+                                                          "cardGeometry":  {
+                                                                               "height":  62,
+                                                                               "rectTop":  539,
+                                                                               "rectBottom":  601,
+                                                                               "visibleHeight":  62,
+                                                                               "percentVisible":  100,
+                                                                               "isTopClipped":  false,
+                                                                               "isBottomClipped":  false
+                                                                           },
+                                                          "stickyOverlap":  {
+                                                                                "headerBottom":  71,
+                                                                                "breadcrumbsBottom":  118,
+                                                                                "effectiveStickyBottom":  118,
+                                                                                "cardClearanceBelowHeader":  468,
+                                                                                "cardClearanceBelowBreadcrumbs":  421,
+                                                                                "cardClearanceBelowEffectiveSticky":  421,
+                                                                                "isCoveredByHeader":  false,
+                                                                                "isCoveredByBreadcrumbs":  false
+                                                                            }
+                                                      }
+                                    },
+               "Laptop_1280x800":  {
+                                       "Preparation":  {
+                                                           "viewport":  {
+                                                                            "width":  1280,
+                                                                            "height":  800
+                                                                        },
+                                                           "header":  {
+                                                                          "height":  71,
+                                                                          "position":  "sticky",
+                                                                          "zIndex":  "1000"
+                                                                      },
+                                                           "breadcrumbs":  {
+                                                                               "height":  47,
+                                                                               "position":  "sticky",
+                                                                               "top":  "71px",
+                                                                               "zIndex":  "990"
+                                                                           },
+                                                           "totalStickyHeight":  118,
+                                                           "scrollYAtSubmit":  630
+                                                       },
+                                       "Execution":  {
+                                                         "sampleCount":  1,
+                                                         "firstSample":  {
+                                                                             "t":  0,
+                                                                             "y":  630
+                                                                         },
+                                                         "lastSample":  {
+                                                                            "t":  0,
+                                                                            "y":  630
+                                                                        },
+                                                         "totalScrollDurationMs":  0,
+                                                         "deltaY":  0,
+                                                         "startScrollY":  630,
+                                                         "finalScrollY":  630,
+                                                         "maxPossibleScrollY":  1551,
+                                                         "documentHeight":  2351,
+                                                         "cardGeometry":  {
+                                                                              "height":  62,
+                                                                              "rectTop":  489,
+                                                                              "rectBottom":  551,
+                                                                              "visibleHeight":  62,
+                                                                              "percentVisible":  100,
+                                                                              "isTopClipped":  false,
+                                                                              "isBottomClipped":  false
+                                                                          },
+                                                         "stickyOverlap":  {
+                                                                               "headerBottom":  71,
+                                                                               "breadcrumbsBottom":  118,
+                                                                               "effectiveStickyBottom":  118,
+                                                                               "cardClearanceBelowHeader":  418,
+                                                                               "cardClearanceBelowBreadcrumbs":  371,
+                                                                               "cardClearanceBelowEffectiveSticky":  371,
+                                                                               "isCoveredByHeader":  false,
+                                                                               "isCoveredByBreadcrumbs":  false
+                                                                           }
+                                                     }
+                                   },
+               "Mobile_390x844":  {
+                                      "Preparation":  {
+                                                          "viewport":  {
+                                                                           "width":  390,
+                                                                           "height":  844
+                                                                       },
+                                                          "header":  {
+                                                                         "height":  71,
+                                                                         "position":  "sticky",
+                                                                         "zIndex":  "1000"
+                                                                     },
+                                                          "breadcrumbs":  {
+                                                                              "height":  47,
+                                                                              "position":  "sticky",
+                                                                              "top":  "71px",
+                                                                              "zIndex":  "990"
+                                                                          },
+                                                          "totalStickyHeight":  118,
+                                                          "scrollYAtSubmit":  2009
+                                                      },
+                                      "Execution":  {
+                                                        "sampleCount":  1,
+                                                        "firstSample":  {
+                                                                            "t":  0,
+                                                                            "y":  2009
+                                                                        },
+                                                        "lastSample":  {
+                                                                           "t":  0,
+                                                                           "y":  2009
+                                                                       },
+                                                        "totalScrollDurationMs":  0,
+                                                        "deltaY":  0,
+                                                        "startScrollY":  2009,
+                                                        "finalScrollY":  2009,
+                                                        "maxPossibleScrollY":  3880,
+                                                        "documentHeight":  4724,
+                                                        "cardGeometry":  {
+                                                                             "height":  86,
+                                                                             "rectTop":  511,
+                                                                             "rectBottom":  596,
+                                                                             "visibleHeight":  86,
+                                                                             "percentVisible":  100,
+                                                                             "isTopClipped":  false,
+                                                                             "isBottomClipped":  false
+                                                                         },
+                                                        "stickyOverlap":  {
+                                                                              "headerBottom":  71,
+                                                                              "breadcrumbsBottom":  118,
+                                                                              "effectiveStickyBottom":  118,
+                                                                              "cardClearanceBelowHeader":  440,
+                                                                              "cardClearanceBelowBreadcrumbs":  393,
+                                                                              "cardClearanceBelowEffectiveSticky":  393,
+                                                                              "isCoveredByHeader":  false,
+                                                                              "isCoveredByBreadcrumbs":  false
+                                                                          }
+                                                    }
+                                  },
+               "Mobile_375x667":  {
+                                      "Preparation":  {
+                                                          "viewport":  {
+                                                                           "width":  375,
+                                                                           "height":  667
+                                                                       },
+                                                          "header":  {
+                                                                         "height":  71,
+                                                                         "position":  "sticky",
+                                                                         "zIndex":  "1000"
+                                                                     },
+                                                          "breadcrumbs":  {
+                                                                              "height":  47,
+                                                                              "position":  "sticky",
+                                                                              "top":  "71px",
+                                                                              "zIndex":  "990"
+                                                                          },
+                                                          "totalStickyHeight":  118,
+                                                          "scrollYAtSubmit":  2097
+                                                      },
+                                      "Execution":  {
+                                                        "sampleCount":  1,
+                                                        "firstSample":  {
+                                                                            "t":  0,
+                                                                            "y":  2097
+                                                                        },
+                                                        "lastSample":  {
+                                                                           "t":  0,
+                                                                           "y":  2097
+                                                                       },
+                                                        "totalScrollDurationMs":  0,
+                                                        "deltaY":  0,
+                                                        "startScrollY":  2097,
+                                                        "finalScrollY":  2097,
+                                                        "maxPossibleScrollY":  4076,
+                                                        "documentHeight":  4743,
+                                                        "cardGeometry":  {
+                                                                             "height":  86,
+                                                                             "rectTop":  423,
+                                                                             "rectBottom":  508,
+                                                                             "visibleHeight":  86,
+                                                                             "percentVisible":  100,
+                                                                             "isTopClipped":  false,
+                                                                             "isBottomClipped":  false
+                                                                         },
+                                                        "stickyOverlap":  {
+                                                                              "headerBottom":  71,
+                                                                              "breadcrumbsBottom":  118,
+                                                                              "effectiveStickyBottom":  118,
+                                                                              "cardClearanceBelowHeader":  352,
+                                                                              "cardClearanceBelowBreadcrumbs":  305,
+                                                                              "cardClearanceBelowEffectiveSticky":  305,
+                                                                              "isCoveredByHeader":  false,
+                                                                              "isCoveredByBreadcrumbs":  false
+                                                                          }
+                                                    }
+                                  }
+           }
+}

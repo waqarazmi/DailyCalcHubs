@@ -1,0 +1,286 @@
+﻿<USER_REQUEST>
+# DAILY CALCHUBS V3 — ABOUT US NAVIGATION FINAL CORRECTIONS
+## BILINGUAL LABEL CONSISTENCY & ACTIVE PARENT INDICATOR
+
+### MODE
+**CONTROLLED IMPLEMENTATION + COMPLETE QA + GIT RELEASE + CLOUDFLARE DEPLOYMENT + LIVE VERIFICATION**
+
+### 1. OBJECTIVE
+
+Implement exactly two corrections to the existing About Us navigation in English and Arabic.
+
+The dedicated English and Arabic About Us Hub Pages have already been implemented and deployed.
+
+This task is strictly limited to:
+1. Correcting the Contact & Support dropdown labels in both languages.
+2. Keeping the About Us parent navigation underline active when any of its four child pages is open.
+
+Do not redesign or restructure the navigation.
+
+### 2. CORRECTION 1 — BILINGUAL CONTACT & SUPPORT LABELS
+
+Update the existing dropdown item labels as follows:
+
+**English:**
+
+Current:
+`Contact`
+
+Required:
+`Contact & Support`
+
+**Arabic:**
+
+Current:
+`اتصل بنا`
+
+Required:
+`التواصل والدعم`
+
+Use the same approved labels consistently wherever the About Us dropdown is rendered, including desktop navigation and mobile navigation.
+
+Preserve the existing destinations exactly:
+
+English:
+- `/contact/`
+
+Arabic:
+- `/ar/contact/`
+
+Do not change the remaining three dropdown labels:
+
+English:
+- `Disclaimer`
+- `Privacy Policy`
+- `Terms of Service`
+
+Arabic:
+- `إخلاء المسؤولية`
+- `سياسة الخصوصية`
+- `شروط الاستخدام`
+
+The dropdown must continue containing exactly four child links in each language.
+
+Do not add a fifth entry.
+
+### 3. CORRECTION 2 — ABOUT US ACTIVE UNDERLINE
+
+**Current issue:**
+
+The About Us parent navigation item displays its active underline when the About Us Hub Page is open.
+
+However, when a visitor opens any child page from the dropdown, the parent underline disappears.
+
+This behavior must be corrected.
+
+**Required behavior:**
+
+Keep the About Us parent navigation underline visibly active whenever the current page belongs to the About Us section.
+
+Apply the same behavior to English and Arabic.
+
+The active parent indicator must remain visible on:
+
+**English:**
+1. `/about/`
+2. `/contact/`
+3. `/disclaimer/`
+4. `/privacy-policy/`
+5. `/terms/`
+
+**Arabic:**
+1. `/ar/about/`
+2. `/ar/contact/`
+3. `/ar/disclaimer/`
+4. `/ar/privacy-policy/`
+5. `/ar/terms/`
+
+The About Us parent underline must remain active across all five corresponding pages in each language.
+
+Implement this using the existing navigation architecture and current active-state conventions.
+
+Requirements:
+
+- Do not rely only on the current page's exact URL matching `/about/`.
+- Recognize the four child institutional routes as part of the same About Us navigation group.
+- Preserve the existing active-state styling and underline appearance.
+- Preserve the four individual destination links.
+- Preserve the existing parent-heading navigation behavior.
+- Preserve the dropdown arrow's open/close behavior.
+- Do not remove or replace other navigation active indicators.
+
+### 4. STRICT SCOPE
+
+Inspect the existing navigation source of truth and modify only what is needed for these two corrections.
+
+Authorized areas:
+
+- English About Us dropdown label.
+- Arabic About Us dropdown label.
+- Desktop About Us active-state logic.
+- Mobile About Us active-state logic, wherever the same parent indicator is implemented.
+- Necessary navigation data or page-group matching logic.
+
+The following must remain unchanged:
+
+- Both About Us Hub Pages and their directory cards.
+- All four institutional destination pages and their content.
+- All ten canonical institutional URLs.
+- Existing navigation destinations.
+- Other navigation categories.
+- Header layout, dimensions and styling beyond the existing active underline behavior.
+- All unrelated website components.
+
+### 5. REQUIRED FUNCTIONAL BEHAVIOR
+
+Preserve the existing navigation architecture:
+
+- Clicking the About Us label opens the appropriate language-specific hub.
+- Clicking the dropdown arrow opens or closes the four-item menu.
+- Clicking a child item navigates to the corresponding page.
+- The parent About Us underline remains active on the hub and all four child pages.
+- English and Arabic menus remain equivalent in structure and meaning.
+
+Do not create duplicate links or additional navigation levels.
+
+### 6. COMPLETE QA — SAME EXECUTION
+
+Verify all five English and five Arabic institutional pages.
+
+**Label verification:**
+- English displays exactly `Contact & Support`.
+- Arabic displays exactly `التواصل والدعم`.
+- Remaining three labels are unchanged.
+- Exactly four dropdown child links exist in each language.
+- All original destinations remain correct.
+
+**Active underline verification:**
+
+Open each of the ten pages and confirm that the About Us parent underline remains visible.
+
+Specifically verify the behavior when navigating from:
+- About Us Hub to Contact & Support.
+- Contact & Support to Disclaimer.
+- Disclaimer to Privacy Policy.
+- Privacy Policy to Terms of Service.
+- Terms of Service back to the About Us Hub.
+
+Perform the same checks in English and Arabic.
+
+**Desktop and Mobile:**
+- Desktop dropdown opens and closes correctly.
+- Mobile accordion behavior remains correct.
+- Parent navigation label and chevron remain functional.
+- Underline does not disappear when a child page becomes active.
+- No duplicate menu items or layout regressions occur.
+
+**Night Mode and Light Mode:**
+- Existing visual styling remains intact.
+- The active underline remains distinguishable in both themes.
+- Arabic RTL and English LTR presentation remain correct.
+
+Confirm no new console errors or broken internal links are introduced.
+
+### 7. GIT AND RELEASE SAFETY
+
+Expected baseline:
+
+- Branch: `main`
+- HEAD: `a5aa162f51f4655ad3c0f9f4326d21e88d25c49b`
+
+Before implementation:
+
+- Verify branch and HEAD.
+- Verify working-tree status.
+- Identify the exact navigation files that need modification.
+
+If unexpected modifications or a baseline discrepancy exist, stop and report the issue without discarding or overwriting existing work.
+
+After implementation:
+
+1. Review the complete Git diff.
+2. Confirm only the two authorized corrections were made.
+3. Confirm all ten destination URLs remain unchanged.
+4. Confirm both Hub Pages and their directory cards are untouched.
+5. Run `git diff --check`.
+6. Confirm no unrelated files or generated QA artifacts are included.
+
+### 8. COMMIT AND PUSH
+
+After successful implementation and QA, create one consolidated commit:
+
+`fix(navigation): finalize bilingual about us labels and active state`
+
+Push to:
+
+`origin/main`
+
+Verify that local `main` and remote `origin/main` are synchronized at the new commit.
+
+Do not create multiple commits.
+
+### 9. CLOUDFLARE PAGES DEPLOYMENT
+
+Follow the established production deployment workflow.
+
+- Monitor the deployment triggered by the push.
+- Avoid duplicate deployments.
+- Confirm Cloudflare Pages build success.
+- Verify the deployed commit matches the release commit.
+
+Do not modify deployment configuration or environment variables.
+
+### 10. LIVE PRODUCTION VERIFICATION
+
+Verify the deployed English and Arabic navigation on all ten institutional pages.
+
+Confirm:
+
+- Correct Contact & Support labels.
+- Exactly four dropdown entries.
+- About Us parent underline active on the hub and every child page.
+- Correct English and Arabic destinations.
+- Desktop and mobile behavior.
+- Night Mode and Light Mode.
+- No regression to the existing navigation or hub pages.
+
+### 11. REQUIRED FINAL REPORT
+
+Create:
+
+`V3_ABOUT_US_BILINGUAL_NAVIGATION_FINAL_CORRECTIONS_RELEASE.md`
+
+Include:
+
+1. Exact files modified.
+2. English label correction.
+3. Arabic label correction.
+4. Confirmation of exactly four dropdown entries per language.
+5. Active underline verification across all ten pages.
+6. Desktop and mobile QA.
+7. Night Mode and Light Mode QA.
+8. Git commit SHA and push confirmation.
+9. Cloudflare deployment/build identifiers.
+10. Live production verification.
+11. Final Git working-tree status.
+12. Any genuine testing limitations.
+
+Final classification:
+
+**PRODUCTION RELEASE COMPLETE — BOTH NAVIGATION CORRECTIONS VERIFIED**
+
+### FINAL EXECUTION AUTHORIZATION
+
+Complete both corrections in one execution:
+
+**Label Correction → Active-State Correction → Complete QA → Git Diff Verification → Commit → Push → Cloudflare Deployment → Live Verification → Final Report.**
+
+No new audit, no redesign, no additional navigation items and no separate QA or deployment prompt.
+
+**FINAL REQUIREMENT: ABOUT US / من نحن with exactly four existing child links, correct bilingual Contact & Support labels, and a continuously active parent underline across the hub and all four child pages.**
+
+Nothing else is authorized.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-05T12:02:24+03:00.
+</ADDITIONAL_METADATA>

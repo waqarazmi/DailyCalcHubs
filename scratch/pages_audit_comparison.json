@@ -1,0 +1,793 @@
+﻿{
+    "MatchedGscRowsCount":  96,
+    "UnmatchedGscRowsCount":  11,
+    "CanonicalsWithGscCount":  96,
+    "CanonicalsWithoutGscCount":  32,
+    "UnmatchedGscUrls":  [
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/?duration=9",
+                                 "Clicks":  "1",
+                                 "Impressions":  "16",
+                                 "CTR":  "6.25%",
+                                 "Position":  "8.94"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/12-month-cost/",
+                                 "Clicks":  "1",
+                                 "Impressions":  "4",
+                                 "CTR":  "25%",
+                                 "Position":  "11.75"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/saudi-iqama-calculator/12-month-cost/",
+                                 "Clicks":  "0",
+                                 "Impressions":  "29",
+                                 "CTR":  "0%",
+                                 "Position":  "8"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/?duration=12",
+                                 "Clicks":  "0",
+                                 "Impressions":  "23",
+                                 "CTR":  "0%",
+                                 "Position":  "15.74"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/saudi-iqama-calculator/?duration=6",
+                                 "Clicks":  "0",
+                                 "Impressions":  "11",
+                                 "CTR":  "0%",
+                                 "Position":  "27.55"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/saudi-iqama-calculator/?duration=12",
+                                 "Clicks":  "0",
+                                 "Impressions":  "8",
+                                 "CTR":  "0%",
+                                 "Position":  "30.75"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/saudi-iqama-calculator/?duration=3",
+                                 "Clicks":  "0",
+                                 "Impressions":  "4",
+                                 "CTR":  "0%",
+                                 "Position":  "12.5"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/about.html",
+                                 "Clicks":  "0",
+                                 "Impressions":  "1",
+                                 "CTR":  "0%",
+                                 "Position":  "1"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/contact.html",
+                                 "Clicks":  "0",
+                                 "Impressions":  "1",
+                                 "CTR":  "0%",
+                                 "Position":  "1"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/privacy-policy.html",
+                                 "Clicks":  "0",
+                                 "Impressions":  "1",
+                                 "CTR":  "0%",
+                                 "Position":  "1"
+                             },
+                             {
+                                 "Top pages":  "https://dailycalchubs.com/terms.html",
+                                 "Clicks":  "0",
+                                 "Impressions":  "1",
+                                 "CTR":  "0%",
+                                 "Position":  "1"
+                             }
+                         ],
+    "CanonicalsWithGsc":  [
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/",
+                                  "Clicks":  404,
+                                  "Impressions":  760,
+                                  "CTR":  "53.16%",
+                                  "Position":  1.7
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/",
+                                  "Clicks":  4,
+                                  "Impressions":  88,
+                                  "CTR":  "4.55%",
+                                  "Position":  3.78
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-inr/",
+                                  "Clicks":  0,
+                                  "Impressions":  73,
+                                  "CTR":  "0%",
+                                  "Position":  11.73
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-pkr/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  4
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-bdt/",
+                                  "Clicks":  1,
+                                  "Impressions":  25,
+                                  "CTR":  "4%",
+                                  "Position":  5.76
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-php/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  4
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-npr/",
+                                  "Clicks":  0,
+                                  "Impressions":  6,
+                                  "CTR":  "0%",
+                                  "Position":  32.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/sar-to-lkr/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  27
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/remittance-fee/",
+                                  "Clicks":  0,
+                                  "Impressions":  56,
+                                  "CTR":  "0%",
+                                  "Position":  5.05
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/remittance-comparison/",
+                                  "Clicks":  0,
+                                  "Impressions":  11,
+                                  "CTR":  "0%",
+                                  "Position":  3.36
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/live-sar-exchange-rate/",
+                                  "Clicks":  0,
+                                  "Impressions":  12,
+                                  "CTR":  "0%",
+                                  "Position":  52.17
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-remittance-calculator/saudi-to-india-remittance-guide/",
+                                  "Clicks":  0,
+                                  "Impressions":  13,
+                                  "CTR":  "0%",
+                                  "Position":  17.92
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  94,
+                                  "CTR":  "0%",
+                                  "Position":  14.12
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/take-home-salary/",
+                                  "Clicks":  0,
+                                  "Impressions":  5,
+                                  "CTR":  "0%",
+                                  "Position":  23.8
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/gosi-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  15,
+                                  "CTR":  "0%",
+                                  "Position":  58.87
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/overtime/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  95
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/eosb/",
+                                  "Clicks":  0,
+                                  "Impressions":  80,
+                                  "CTR":  "0%",
+                                  "Position":  55.04
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/final-settlement/",
+                                  "Clicks":  0,
+                                  "Impressions":  7,
+                                  "CTR":  "0%",
+                                  "Position":  32.57
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/daily-salary/",
+                                  "Clicks":  0,
+                                  "Impressions":  3,
+                                  "CTR":  "0%",
+                                  "Position":  7
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/annual-salary/",
+                                  "Clicks":  0,
+                                  "Impressions":  4,
+                                  "CTR":  "0%",
+                                  "Position":  27.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/salary-increment/",
+                                  "Clicks":  0,
+                                  "Impressions":  60,
+                                  "CTR":  "0%",
+                                  "Position":  8.92
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-salary-calculator/resignation-gratuity/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  37
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  27,
+                                  "CTR":  "0%",
+                                  "Position":  1
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/dependent-fee/",
+                                  "Clicks":  0,
+                                  "Impressions":  15,
+                                  "CTR":  "0%",
+                                  "Position":  27.2
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/maktab-amal/",
+                                  "Clicks":  0,
+                                  "Impressions":  12,
+                                  "CTR":  "0%",
+                                  "Position":  8.75
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/work-permit/",
+                                  "Clicks":  0,
+                                  "Impressions":  7,
+                                  "CTR":  "0%",
+                                  "Position":  6.14
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/iqama-cost/",
+                                  "Clicks":  1,
+                                  "Impressions":  44,
+                                  "CTR":  "2.27%",
+                                  "Position":  37.82
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/family-dependent-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  15,
+                                  "CTR":  "0%",
+                                  "Position":  7.93
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/saudi-iqama-calculator/renewal-guide/",
+                                  "Clicks":  0,
+                                  "Impressions":  8,
+                                  "CTR":  "0%",
+                                  "Position":  25.12
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/prayer-times/",
+                                  "Clicks":  1,
+                                  "Impressions":  94,
+                                  "CTR":  "1.06%",
+                                  "Position":  5.46
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/shariah-sip-calculator/",
+                                  "Clicks":  2,
+                                  "Impressions":  65,
+                                  "CTR":  "3.08%",
+                                  "Position":  8.2
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/about/",
+                                  "Clicks":  3,
+                                  "Impressions":  227,
+                                  "CTR":  "1.32%",
+                                  "Position":  1.47
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/privacy-policy/",
+                                  "Clicks":  0,
+                                  "Impressions":  28,
+                                  "CTR":  "0%",
+                                  "Position":  11.82
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/terms/",
+                                  "Clicks":  1,
+                                  "Impressions":  69,
+                                  "CTR":  "1.45%",
+                                  "Position":  3.52
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/disclaimer/",
+                                  "Clicks":  2,
+                                  "Impressions":  102,
+                                  "CTR":  "1.96%",
+                                  "Position":  2.88
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/contact/",
+                                  "Clicks":  1,
+                                  "Impressions":  230,
+                                  "CTR":  "0.43%",
+                                  "Position":  1.55
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/age-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  29,
+                                  "CTR":  "0%",
+                                  "Position":  40.14
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/discount-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  4,
+                                  "CTR":  "0%",
+                                  "Position":  8.75
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/electricity-cost-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  13,
+                                  "CTR":  "0%",
+                                  "Position":  51.15
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/percentage-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  3.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/gpa-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  9,
+                                  "CTR":  "0%",
+                                  "Position":  31.56
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/unit-converter/",
+                                  "Clicks":  0,
+                                  "Impressions":  14,
+                                  "CTR":  "0%",
+                                  "Position":  11.29
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/fuel-cost-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  65,
+                                  "CTR":  "0%",
+                                  "Position":  16.75
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/everyday-smart-calculator/split-bill-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  3,
+                                  "CTR":  "0%",
+                                  "Position":  9.67
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/shariah-sip-calculator/sip-calculator/",
+                                  "Clicks":  1,
+                                  "Impressions":  136,
+                                  "CTR":  "0.74%",
+                                  "Position":  6.83
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/shariah-sip-calculator/sip-goal-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  5,
+                                  "CTR":  "0%",
+                                  "Position":  29.4
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/shariah-sip-calculator/lump-sum-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  14,
+                                  "CTR":  "0%",
+                                  "Position":  28.21
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/travel-booking-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  464,
+                                  "CTR":  "0%",
+                                  "Position":  9.24
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/travel-booking-calculator/flight-cost/",
+                                  "Clicks":  4,
+                                  "Impressions":  868,
+                                  "CTR":  "0.46%",
+                                  "Position":  9.85
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/travel-booking-calculator/hotel-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  8,
+                                  "CTR":  "0%",
+                                  "Position":  2.12
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/travel-booking-calculator/booking-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  8,
+                                  "CTR":  "0%",
+                                  "Position":  14.38
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/travel-booking-calculator/expense-split/",
+                                  "Clicks":  0,
+                                  "Impressions":  217,
+                                  "CTR":  "0%",
+                                  "Position":  19.29
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/",
+                                  "Clicks":  1,
+                                  "Impressions":  17,
+                                  "CTR":  "5.88%",
+                                  "Position":  5.65
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/",
+                                  "Clicks":  2,
+                                  "Impressions":  41,
+                                  "CTR":  "4.88%",
+                                  "Position":  17.9
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-inr/",
+                                  "Clicks":  0,
+                                  "Impressions":  48,
+                                  "CTR":  "0%",
+                                  "Position":  17.85
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-bdt/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  8.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-lkr/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  11
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/remittance-fee/",
+                                  "Clicks":  0,
+                                  "Impressions":  34,
+                                  "CTR":  "0%",
+                                  "Position":  6.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/remittance-comparison/",
+                                  "Clicks":  3,
+                                  "Impressions":  25,
+                                  "CTR":  "12%",
+                                  "Position":  8.64
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/live-sar-exchange-rate/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  44
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-remittance-calculator/saudi-to-india-remittance-guide/",
+                                  "Clicks":  0,
+                                  "Impressions":  19,
+                                  "CTR":  "0%",
+                                  "Position":  7.21
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/prayer-times/",
+                                  "Clicks":  0,
+                                  "Impressions":  5,
+                                  "CTR":  "0%",
+                                  "Position":  7.4
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-salary-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  25,
+                                  "CTR":  "0%",
+                                  "Position":  51.68
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-salary-calculator/eosb/",
+                                  "Clicks":  0,
+                                  "Impressions":  7,
+                                  "CTR":  "0%",
+                                  "Position":  57.86
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-salary-calculator/salary-increment/",
+                                  "Clicks":  0,
+                                  "Impressions":  39,
+                                  "CTR":  "0%",
+                                  "Position":  7.56
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-salary-calculator/overtime/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  98
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-salary-calculator/resignation-gratuity/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  79
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/iqama-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  7,
+                                  "CTR":  "0%",
+                                  "Position":  7.43
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/dependent-fee/",
+                                  "Clicks":  0,
+                                  "Impressions":  11,
+                                  "CTR":  "0%",
+                                  "Position":  49.91
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/work-permit/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  11
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/family-dependent-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  5,
+                                  "CTR":  "0%",
+                                  "Position":  5.8
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/saudi-iqama-calculator/renewal-guide/",
+                                  "Clicks":  0,
+                                  "Impressions":  13,
+                                  "CTR":  "0%",
+                                  "Position":  13.15
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/age-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  29,
+                                  "CTR":  "0%",
+                                  "Position":  38.03
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/fuel-cost-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  48.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/discount-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  44.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/split-bill-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  1.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/bmi-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  65
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/gpa-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  14,
+                                  "CTR":  "0%",
+                                  "Position":  70.86
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/unit-converter/",
+                                  "Clicks":  0,
+                                  "Impressions":  3,
+                                  "CTR":  "0%",
+                                  "Position":  28.33
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/percentage-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  9,
+                                  "CTR":  "0%",
+                                  "Position":  54.11
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/everyday-smart-calculator/tip-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  11
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/shariah-sip-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  19
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/shariah-sip-calculator/sip-calculator/",
+                                  "Clicks":  1,
+                                  "Impressions":  8,
+                                  "CTR":  "12.5%",
+                                  "Position":  5.25
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/shariah-sip-calculator/sip-goal-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  6
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/shariah-sip-calculator/monthly-investment-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  2
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/shariah-sip-calculator/lump-sum-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  26,
+                                  "CTR":  "0%",
+                                  "Position":  7.38
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/travel-booking-calculator/",
+                                  "Clicks":  0,
+                                  "Impressions":  1,
+                                  "CTR":  "0%",
+                                  "Position":  10
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/travel-booking-calculator/flight-cost/",
+                                  "Clicks":  2,
+                                  "Impressions":  90,
+                                  "CTR":  "2.22%",
+                                  "Position":  6.67
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/travel-booking-calculator/hotel-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  3,
+                                  "CTR":  "0%",
+                                  "Position":  6.33
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/travel-booking-calculator/booking-cost/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  19.5
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/about/",
+                                  "Clicks":  3,
+                                  "Impressions":  173,
+                                  "CTR":  "1.73%",
+                                  "Position":  1.92
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/terms/",
+                                  "Clicks":  0,
+                                  "Impressions":  53,
+                                  "CTR":  "0%",
+                                  "Position":  5.89
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/disclaimer/",
+                                  "Clicks":  0,
+                                  "Impressions":  2,
+                                  "CTR":  "0%",
+                                  "Position":  35
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/contact/",
+                                  "Clicks":  1,
+                                  "Impressions":  37,
+                                  "CTR":  "2.7%",
+                                  "Position":  1.59
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/guides/",
+                                  "Clicks":  3,
+                                  "Impressions":  195,
+                                  "CTR":  "1.54%",
+                                  "Position":  1.72
+                              },
+                              {
+                                  "Canonical":  "https://dailycalchubs.com/ar/guides/",
+                                  "Clicks":  4,
+                                  "Impressions":  179,
+                                  "CTR":  "2.23%",
+                                  "Position":  1.65
+                              }
+                          ],
+    "CanonicalsWithoutGsc":  [
+                                 "https://dailycalchubs.com/saudi-salary-calculator/basic-salary/",
+                                 "https://dailycalchubs.com/saudi-salary-calculator/salary-allowances/",
+                                 "https://dailycalchubs.com/saudi-salary-calculator/hourly-salary/",
+                                 "https://dailycalchubs.com/saudi-iqama-calculator/renewal-fee/",
+                                 "https://dailycalchubs.com/everyday-smart-calculator/",
+                                 "https://dailycalchubs.com/everyday-smart-calculator/bmi-calculator/",
+                                 "https://dailycalchubs.com/everyday-smart-calculator/appliance-electricity-consumption/",
+                                 "https://dailycalchubs.com/everyday-smart-calculator/tip-calculator/",
+                                 "https://dailycalchubs.com/everyday-smart-calculator/time-duration-calculator/",
+                                 "https://dailycalchubs.com/shariah-sip-calculator/monthly-investment-calculator/",
+                                 "https://dailycalchubs.com/travel-booking-calculator/travel-budget/",
+                                 "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-pkr/",
+                                 "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-php/",
+                                 "https://dailycalchubs.com/ar/saudi-remittance-calculator/sar-to-npr/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/final-settlement/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/take-home-salary/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/basic-salary/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/daily-salary/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/hourly-salary/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/annual-salary/",
+                                 "https://dailycalchubs.com/ar/saudi-salary-calculator/salary-allowances/",
+                                 "https://dailycalchubs.com/ar/saudi-iqama-calculator/",
+                                 "https://dailycalchubs.com/ar/saudi-iqama-calculator/maktab-amal/",
+                                 "https://dailycalchubs.com/ar/saudi-iqama-calculator/renewal-fee/",
+                                 "https://dailycalchubs.com/ar/everyday-smart-calculator/",
+                                 "https://dailycalchubs.com/ar/everyday-smart-calculator/electricity-cost-calculator/",
+                                 "https://dailycalchubs.com/ar/everyday-smart-calculator/appliance-electricity-consumption/",
+                                 "https://dailycalchubs.com/ar/everyday-smart-calculator/time-duration-calculator/",
+                                 "https://dailycalchubs.com/ar/travel-booking-calculator/travel-budget/",
+                                 "https://dailycalchubs.com/ar/travel-booking-calculator/expense-split/",
+                                 "https://dailycalchubs.com/ar/privacy-policy/"
+                             ]
+}
