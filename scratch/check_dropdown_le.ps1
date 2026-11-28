@@ -1,7 +1,0 @@
-$raw = [System.IO.File]::ReadAllBytes('about/index.html')
-$text = [System.Text.Encoding]::UTF8.GetString($raw)
-$idx = $text.IndexOf('id="aboutUsDropdown"')
-$end = $text.IndexOf('</nav>', $idx)
-$slice = $text.Substring($idx - 47, $end - ($idx - 47))
-Write-Output ("Slice length: {0}" -f $slice.Length)
-Write-Output ("Contains CRLF: {0}, Contains LF: {1}" -f $slice.Contains("`r`n"), $slice.Contains("`n"))
