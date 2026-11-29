@@ -833,8 +833,8 @@
           <h3 class="sidebar-card-heading"><i class="fas fa-scale-balanced"></i> شرائح المادة 85 نظاماً</h3>
           <ul class="rules-list">
             <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>أقل من سنتين:</strong> لا يستحق العامل أي مكافأة عند الاستقالة قبل إكمال عامين كاملين من الخدمة.</div></li>
-            <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>من 2 إلى 5 سنوات:</strong> يستحق العامل ثلث المكافأة القانونية (33.33%).</div></li>
-            <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>من 5 إلى 10 سنوات:</strong> يستحق العامل ثلثي المكافأة القانونية (66.67%).</div></li>
+            <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>من 2 إلى 5 سنوات (ولا تزيد على 5 سنوات):</strong> يستحق العامل ثلث المكافأة القانونية (33.33%) بما يشمل إتمام 5 سنوات بالضبط.</div></li>
+            <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>أكثر من 5 إلى أقل من 10 سنوات:</strong> يستحق العامل ثلثي المكافأة القانونية (66.67%) إذا زادت خدمته على 5 سنوات ولم تبلغ 10 سنوات.</div></li>
             <li class="rules-item"><i class="fas fa-check-circle rules-icon"></i><div><strong>10 سنوات فأكثر:</strong> يستحق العامل المكافأة كاملة بنسبة 100%.</div></li>
           </ul>
         </div>
@@ -900,11 +900,11 @@
           ratioLabel = "0% (أقل من سنتين)";
           const to2 = (2 - totalYears).toFixed(1);
           milestone = 'إكمال سنتين (متبقي ' + to2 + ' سنة) لنسبة 33.3%';
-        } else if (totalYears < 5) {
+        } else if (totalYears <= 5) {
           ratio = 1 / 3;
           ratioLabel = "33.33% (الثلث)";
           const to5 = (5 - totalYears).toFixed(1);
-          milestone = 'إكمال 5 سنوات (متبقي ' + to5 + ' سنة) لنسبة 66.7%';
+          milestone = totalYears === 5 ? 'تجاوز 5 سنوات (> 5 سنوات) لنسبة 66.7%' : 'تجاوز 5 سنوات (متبقي ' + to5 + ' سنة+) لنسبة 66.7%';
         } else if (totalYears < 10) {
           ratio = 2 / 3;
           ratioLabel = "66.67% (الثلثان)";

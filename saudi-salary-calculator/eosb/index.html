@@ -956,8 +956,8 @@
             </thead>
             <tbody>
               <tr><td>Less than 2 Years</td><td>0% (No Gratuity)</td></tr>
-              <tr><td>2 to 5 Years</td><td>1/3 (33.33%) of Award</td></tr>
-              <tr><td>5 to 10 Years</td><td>2/3 (66.67%) of Award</td></tr>
+              <tr><td>2 to 5 Years (Incl. 5.0 Yrs)</td><td>1/3 (33.33%) of Award</td></tr>
+              <tr><td>Over 5 to &lt; 10 Years</td><td>2/3 (66.67%) of Award</td></tr>
               <tr><td>10+ Years</td><td>100% (Full Award)</td></tr>
             </tbody>
           </table>
@@ -1115,12 +1115,12 @@
         if (totalYears < 2) {
           entitlementRatio = 0;
           ratioLabel = "0% (< 2 Years Resignation)";
-        } else if (totalYears < 5) {
+        } else if (totalYears <= 5) {
           entitlementRatio = 1 / 3;
-          ratioLabel = "33.33% (2-5 Yrs Resignation)";
+          ratioLabel = "33.33% (2-5 Yrs, Incl. 5.0)";
         } else if (totalYears < 10) {
           entitlementRatio = 2 / 3;
-          ratioLabel = "66.67% (5-10 Yrs Resignation)";
+          ratioLabel = "66.67% (>5 to <10 Yrs Resignation)";
         } else {
           entitlementRatio = 1.0;
           ratioLabel = "100% (10+ Yrs Resignation)";

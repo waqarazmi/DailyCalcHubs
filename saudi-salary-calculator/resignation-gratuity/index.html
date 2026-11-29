@@ -898,11 +898,11 @@
             </li>
             <li class="rules-item">
               <i class="fas fa-check-circle rules-icon" style="color:#f59e0b;"></i>
-              <div><strong>2 to 5 Years: 1/3 Payout (33.33%):</strong> You receive one-third of the statutory award.</div>
+              <div><strong>2 to 5 Years (Incl. 5.0 Yrs): 1/3 Payout (33.33%):</strong> Under Article 85 (&ldquo;not exceeding 5 years&rdquo;), you receive one-third of the statutory award.</div>
             </li>
             <li class="rules-item">
               <i class="fas fa-check-circle rules-icon" style="color:#3b82f6;"></i>
-              <div><strong>5 to 10 Years: 2/3 Payout (66.67%):</strong> You receive two-thirds of the statutory award.</div>
+              <div><strong>Over 5 to &lt; 10 Years (&gt; 5.0 to &lt; 10.0): 2/3 Payout (66.67%):</strong> Once service exceeds 5 full years and before reaching 10 years, you receive two-thirds.</div>
             </li>
             <li class="rules-item">
               <i class="fas fa-award rules-icon" style="color:#10b981;"></i>
@@ -936,14 +936,14 @@
       <h3>Detailed Breakdown of the 4 Resignation Tiers</h3>
       <ul>
         <li><strong>Tier 1 &mdash; Less than 2 Continuous Years:</strong> The employee is not entitled to any End of Service Gratuity (0 SAR). Resigning at 1 year and 11 months means losing the entire accrued severance.</li>
-        <li><strong>Tier 2 &mdash; Between 2 and 5 Years:</strong> The employee is legally entitled to <strong>one-third (1/3 or 33.33%)</strong> of the full award calculated under Article 84.</li>
-        <li><strong>Tier 3 &mdash; Between 5 and 10 Years:</strong> The employee is entitled to <strong>two-thirds (2/3 or 66.67%)</strong> of the statutory award.</li>
+        <li><strong>Tier 2 &mdash; 2 to 5 Years (Up to &amp; Including 5.0 Years):</strong> Under Article 85 (&ldquo;not exceeding 5 years&rdquo;), the employee is legally entitled to <strong>one-third (1/3 or 33.33%)</strong> of the full award calculated under Article 84.</li>
+        <li><strong>Tier 3 &mdash; Over 5 Years &amp; Under 10 Years (&gt; 5.0 to &lt; 10.0):</strong> Once continuous service exceeds 5 years and has not reached 10 years, the employee is entitled to <strong>two-thirds (2/3 or 66.67%)</strong> of the statutory award.</li>
         <li><strong>Tier 4 &mdash; 10 or More Years:</strong> The employee receives <strong>100% of the full gratuity</strong>, exactly as if they had been terminated by the employer or reached retirement.</li>
       </ul>
 
       <div class="content-callout">
         <strong>Strategic Resignation Timing:</strong><br>
-        If an employee has completed 4 years and 10 months of service, resigning immediately limits the award to 33.33%. By completing just 2 more months to surpass 5 full years, the payout entitlement automatically doubles to 66.67%!
+        If an employee has completed 4 years and 10 months of service, resigning immediately limits the award to 33.33% (one-third). Under Article 85, even completing exactly 5.0 years remains at 1/3rd (&ldquo;not exceeding 5 years&rdquo;) &mdash; by continuing just past 5 years (e.g., 5 years and 1 month), the payout tier doubles to 66.67%!
       </div>
 
       <h2>Frequently Asked Questions</h2>
@@ -1022,11 +1022,11 @@
           ratioLabel = "0% (< 2 Years)";
           const to2 = (2 - totalYears).toFixed(1);
           milestone = 'Reach 2.0 Yrs (' + to2 + ' yrs left) for 33.3%';
-        } else if (totalYears < 5) {
+        } else if (totalYears <= 5) {
           ratio = 1 / 3;
           ratioLabel = "33.33% (One-Third)";
           const to5 = (5 - totalYears).toFixed(1);
-          milestone = 'Reach 5.0 Yrs (' + to5 + ' yrs left) for 66.7%';
+          milestone = totalYears === 5 ? 'Exceed 5.0 Yrs (> 5 yrs) for 66.7%' : 'Pass 5.0 Yrs (' + to5 + ' yrs + 1 mo) for 66.7%';
         } else if (totalYears < 10) {
           ratio = 2 / 3;
           ratioLabel = "66.67% (Two-Thirds)";
