@@ -807,11 +807,12 @@
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="alOther">بدلات أخرى ثابتة (هاتف، طبيعة عمل، عمولات)</label>
+            <label class="form-label" for="alOther">بدلات أخرى غير خاضعة للتأمينات (هاتف، طعام، طبيعة عمل)</label>
             <div class="input-with-addons">
               <div class="input-addon-badge">ر.س</div>
               <input type="number" id="alOther" class="calc-input" value="500" min="0" max="50000" step="50" placeholder="أدخل البدلات الأخرى (اختياري)" dir="ltr" inputmode="decimal">
             </div>
+            <small style="display:block; margin-top:6px; font-size:12px; color:#64748b; line-height:1.5;">لا تُدرج العمولات في هذا الحقل؛ تُحتسب ضمن الأجر الأساسي الخاضع للاشتراك وفقاً للأنظمة.</small>
           </div>
 
           <div class="result-summary-box">
@@ -947,7 +948,7 @@
       const other = parseFloat(document.getElementById('alOther').value) || 0;
 
       const gross = basic + housing + transport + other;
-      const gosiWage = basic + housing;
+      const gosiWage = Math.min(45000, basic + housing);
       const totalAllowances = housing + transport + other;
       const allowancesPct = gross > 0 ? ((totalAllowances / gross) * 100) : 0;
 
@@ -974,7 +975,7 @@
           <td><strong>بدل النقل والانتقال</strong></td>
           <td>${transport.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ر.س</td>
           <td>${gross > 0 ? ((transport / gross) * 100).toFixed(1) : 0}%</td>
-          <td>معفى من التأمينات ولا يدخل في حساب نهاية الخدمة</td>
+          <td>معفى من التأمينات الاجتماعية، ويدخل في حساب مكافأة نهاية الخدمة إذا كان بدلاً نقدياً ثابتاً ومستمراً في العقد (المادتان 2 و84)</td>
         </tr>
         <tr>
           <td><strong>بدلات ومزايا أخرى</strong></td>

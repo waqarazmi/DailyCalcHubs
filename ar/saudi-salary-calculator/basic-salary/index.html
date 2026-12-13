@@ -875,7 +875,7 @@
           <ul class="rules-list">
             <li class="rules-item">
               <i class="fas fa-check-circle rules-icon"></i>
-              <div><strong>مكافأة نهاية الخدمة (EOSB):</strong> تُحسب المكافأة على الأجر الأخير (الأساسي + بدل السكن) وفق المادة 84.</div>
+              <div><strong>مكافأة نهاية الخدمة (EOSB):</strong> تُحسب المكافأة على الأجر الفعلي الأخير (الأساسي + البدلات الثابتة بالعقد كالسكن والنقل وفق المادتين 2 و84، بينما قد تُستبعد المبالغ المتغيرة أو غير المنتظمة بموجب المادة 86).</div>
             </li>
             <li class="rules-item">
               <i class="fas fa-check-circle rules-icon"></i>
@@ -965,7 +965,8 @@
       const basic = total * basicPct;
       const housing = total * housingPct;
       const transport = total * transportPct;
-      const gosiWage = basic + housing;
+      const eosbBase = total;
+      const gosiWage = Math.min(45000, basic + housing);
 
       document.getElementById('basicResultDisplay').textContent = basic.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س';
       document.getElementById('basicPctTag').innerHTML = `<i class="fas fa-check-circle" style="color:#10b981;"></i> <span>يمثل ${Math.round(basicPct * 100)}% من إجمالي الباقة</span>`;
@@ -982,9 +983,9 @@
         </tr>
         <tr>
           <td><strong>أساس مكافأة نهاية الخدمة</strong></td>
-          <td>الأجر الفعلي الأخير (أساسي + سكن)</td>
-          <td><strong>${gosiWage.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ر.س</strong></td>
-          <td>المادة 84 من نظام العمل السعودي</td>
+          <td>الأجر الفعلي الأخير (الأساسي + البدلات الثابتة بالعقد)<br><small style="color:#64748b;">بافتراض ثبات البدلات بالعقد؛ قد تُستبعد البنود المتغيرة أو التقديرية</small></td>
+          <td><strong>${eosbBase.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ر.س</strong></td>
+          <td>المادتان 2 و84 من نظام العمل السعودي (دون سقف التأمينات)</td>
         </tr>
         <tr>
           <td><strong>أجر ساعة العمل الأساسية</strong></td>
