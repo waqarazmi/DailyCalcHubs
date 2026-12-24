@@ -158,6 +158,19 @@
   </script>
 
   <style>
+    :root {
+      --bg-light: #f8fafc;
+      --bg-white: #ffffff;
+      --navy-dark: #0f172a;
+      --navy-footer: #081024;
+      --border-light: #e2e8f0;
+      --text-muted: #64748b;
+      --text-dark: #0f172a;
+      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    }
+    body {
+      background-color: var(--bg-light);
+    }
     /* Local styles matching English hub */
     .hub-hero {
       background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
@@ -454,6 +467,12 @@
     .content-article h2:first-of-type { margin-top: 0; }
     .content-article h3 { font-size: 18px; font-weight: 700; color: var(--navy-dark); margin: 24px 0 12px; }
     .content-article p { font-size: 15px; line-height: 1.8; color: #334155; margin-bottom: 18px; }
+    .content-article ul, .content-article ol { margin-right: 20px; margin-bottom: 18px; font-size: 15px; color: #334155; line-height: 1.8; }
+    .content-article li { margin-bottom: 8px; }
+    .faq-item { border: 1px solid var(--border-light); border-radius: 10px; margin-bottom: 12px; background: #ffffff; overflow: hidden; }
+    .faq-question { padding: 18px 22px; font-weight: 700; font-size: 15px; color: var(--navy-dark); cursor: pointer; display: flex; justify-content: space-between; align-items: center; user-select: none; background: #ffffff; }
+    .faq-question:hover { background: #f8fafc; }
+    .faq-answer { padding: 0 22px 18px; font-size: 14px; line-height: 1.7; color: #475569; }
     .faq-accordion-item {
       background: #ffffff;
       border: 1px solid #e2e8f0;
