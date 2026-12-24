@@ -92,18 +92,28 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebApplication",
-        "@id": "https://dailycalchubs.com/ar/saudi-remittance-calculator/#app",
-        "name": "حاسبة تحويل الأموال في السعودية - DailyCalcHubs",
-        "url": "https://dailycalchubs.com/ar/saudi-remittance-calculator/",
+        "@type": "CollectionPage",
+        "@id": "https://dailycalchubs.com/ar/guides/#webpage",
+        "url": "https://dailycalchubs.com/ar/guides/",
+        "name": "الأدلة الإرشادية والمقالات | DailyCalcHubs",
+        "description": "استكشف أدلتنا المنهجية المفصلة والخطوات الإدارية المصممة للمقيمين والوافدين في المملكة العربية السعودية.",
         "inLanguage": "ar-SA",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "All",
-        "description": "حاسبة حية لتحويل الريال السعودي مع مقارنة أسعار الصرف الفعلية ورسوم التحويل والمبلغ المستلم عبر تطبيق برق، STC Pay، يورباي، وتحويل الراجحي.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "SAR"
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "الدليل الشامل لتجديد الإقامة في السعودية 2026",
+              "url": "https://dailycalchubs.com/ar/saudi-iqama-calculator/renewal-guide/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "الدليل الشامل لتحويل الأموال من السعودية إلى الهند 2026",
+              "url": "https://dailycalchubs.com/ar/saudi-remittance-calculator/saudi-to-india-remittance-guide/"
+            }
+          ]
         }
       },
       {
@@ -120,43 +130,6 @@
             "position": 2,
             "name": "الأدلة الإرشادية",
             "item": "https://dailycalchubs.com/ar/guides/"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "ما هو أفضل تطبيق لتحويل الأموال من السعودية إلى الهند؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "توفر المنصات الرقمية مثل تطبيق برق (Barq) في كثير من الأحيان أعلى مبلغ تسليم صافٍ إلى الهند بفضل فارق سعر الصرف الضيق وعروض التحويل بدون رسوم. كما تشمل الخيارات الشائعة STC Pay ويورباي وتحويل الراجحي، والتي تتراوح رسومها عادة بين 10 إلى 17.25 ريال سعودي لكل حوالة."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تطبق ضريبة القيمة المضافة بنسبة 15% على الحوالات الدولية من السعودية؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "وفقاً للوائح هيئة الزكاة والضريبة والجمارك (ZATCA)، تطبق ضريبة القيمة المضافة (15%) فقط على رسوم الخدمة الإدارية التي يتقاضاها البنك أو المحفظة، ولا تطبق إطلاقاً على أصل مبلغ الحوالة المالية. على سبيل المثال، إذا كانت رسوم التحويل 10 ريالات، تضاف إليها ضريبة بقيمة 1.50 ريال."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "ما هو الحد الأقصى القانوني للحوالات المالية للمقيمين في السعودية؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يلزم البنك المركزي السعودي (ساما) البنوك والمحافظ المرخصة بمراقبة التحويلات الدولية ومطابقتها مع الراتب الموثق للمقيم في التأمينات الاجتماعية (GOSI) ونظام حماية الأجور. ورغم أن الحدود اليومية للمحافظ تتراوح غالباً بين 10,000 إلى 20,000 ريال، إلا أن التحويلات التراكمية التي تتجاوز الدخل السنوي المعلن قد تتطلب تقديم إثبات لمصدر الأموال."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "لماذا يختلف سعر صرف التحويل في التطبيقات عن السعر المعروض في جوجل؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "السعر المعروض في محرك بحث جوجل هو سعر الصرف بين البنوك (Interbank Wholesale Rate)، وهو مخصص للتداولات المؤسسية الضخمة بملايين الدولارات. أما شركات التحويل والمحافظ الرقمية فتضيف هامش ربح بسيط (سبريد) لتغطية تقلبات أسعار الصرف، العمليات التشغيلية، ورسوم المقاصة مع البنوك المستلمة."
-            }
           }
         ]
       }
