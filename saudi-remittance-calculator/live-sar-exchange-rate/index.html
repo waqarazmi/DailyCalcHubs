@@ -13,7 +13,7 @@
     })();
   </script>
   <title>Reference Saudi Riyal (SAR) Exchange Rates Today: Daily Currency Board</title>
-  <meta name="description" content="Daily Saudi Riyal (SAR) live currency board. Track reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, and EGP synchronized with global interbank feeds.">
+  <meta name="description" content="Daily Saudi Riyal (SAR) reference currency board. Track daily reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, EGP, and CAD via ExchangeRate-API.">
   <meta name="keywords" content="Reference SAR exchange rate today, Saudi Riyal conversion board, SAR to INR reference, SAMA USD peg 3.75, Saudi forex rates 2026">
   <link rel="canonical" href="https://dailycalchubs.com/saudi-remittance-calculator/live-sar-exchange-rate/">
   <link rel="alternate" hreflang="ar" href="https://dailycalchubs.com/ar/saudi-remittance-calculator/live-sar-exchange-rate/">
@@ -32,7 +32,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://dailycalchubs.com/saudi-remittance-calculator/live-sar-exchange-rate/">
   <meta property="og:title" content="Reference Saudi Riyal (SAR) Exchange Rates Today: Daily Currency Board">
-  <meta property="og:description" content="Daily Saudi Riyal (SAR) live currency board. Track reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, and EGP synchronized with global interbank feeds.">
+  <meta property="og:description" content="Daily Saudi Riyal (SAR) reference currency board. Track daily reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, EGP, and CAD via ExchangeRate-API.">
   <meta property="og:image" content="https://dailycalchubs.com/og-image.jpg">
   <meta property="og:image:secure_url" content="https://dailycalchubs.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reference Saudi Riyal (SAR) Exchange Rates Today: Daily Currency Board">
-  <meta name="twitter:description" content="Daily Saudi Riyal (SAR) live currency board. Track reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, and EGP synchronized with global interbank feeds.">
+  <meta name="twitter:description" content="Daily Saudi Riyal (SAR) reference currency board. Track daily reference SAR exchange rates against INR, PKR, BDT, PHP, NPR, LKR, USD, EUR, GBP, AED, EGP, and CAD via ExchangeRate-API.">
   <meta name="twitter:image" content="https://dailycalchubs.com/og-image.jpg">
 
   <!-- DailyCalcHubs Owner Admin Exclusion Mode (Zero GA4 Views / Zero AdSense Impressions) -->
@@ -1020,7 +1020,7 @@
           <span id="boardStatusText">Daily Reference Rate Active</span>
         </div>
         <div style="font-size:13px; color:#64748b; font-weight:600;" id="boardTimestamp">
-          Updated: Just Now
+          Checking reference feed timestamp...
         </div>
       </div>
 
@@ -1053,7 +1053,12 @@
         <code>1 SAR in Target Currency = (Target Currency per USD) &divide; 3.75</code>
       </div>
       <p>
-        When the Indian Rupee or Pakistani Rupee depreciates against the US Dollar on global exchanges, the Saudi Riyal automatically appreciates against those currencies by the exact same proportion!
+        When the Indian Rupee or Pakistani Rupee depreciates against the US Dollar on global exchanges, the Saudi Riyal automatically appreciates against those currencies by the exact same proportion. For the Nepalese Rupee (NPR), this board computes an estimated reference conversion derived from the Saudi Riyal to Indian Rupee rate multiplied by the official <code>1 INR = 1.60 NPR</code> peg rather than an independent Nepal forex quote.
+      </p>
+
+      <h3>Data Source, Refresh Schedule &amp; VAT Transparency</h3>
+      <p>
+        Rates shown on this board are retrieved from the public <strong>ExchangeRate-API</strong> feed (<code>open.er-api.com/v6/latest/USD</code>), which refreshes upstream reference rates approximately <strong>once every 24 hours</strong>, combined with a <strong>5-minute local browser cache</strong> (<code>dch_forex_cache_v3</code>). The displayed timestamp indicates when ExchangeRate-API updated its feed rather than when you opened this page. These mid-market figures are reference estimates, not guaranteed transfer execution rates; retail providers apply exchange spreads and explicit transfer fees. Under ZATCA VAT Implementing Regulations (Article 29(1)), Saudi <strong>15% VAT</strong> applies to explicit transfer/service fees rather than the remitted principal or implicit FX spread.
       </p>
 
       <h2>Frequently Asked Questions</h2>
@@ -1118,33 +1123,89 @@
       { code: 'CAD', name: 'Canadian Dollar', flag: '\uD83C\uDDE8\uD83C\uDDE6', cc: 'ca', sym: 'C$', link: '/saudi-remittance-calculator/' }
     ];
 
+    function readBoardCacheMeta() {
+      try {
+        var raw = localStorage.getItem('dch_forex_cache_v3');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function formatLocalTimeLabel(ts) {
+      if (!ts) return '';
+      try {
+        return new Date(ts).toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      } catch (e) {
+        return '';
+      }
+    }
+
+    function renderUnavailableState(badge, text, timeEl, grid, reasonText) {
+      badge.style.background = '#fef2f2';
+      badge.style.color = '#991b1b';
+      badge.style.border = '1px solid #fecaca';
+      text.textContent = 'Reference Feed Unavailable';
+      timeEl.textContent = 'Source timestamp unavailable';
+      grid.innerHTML = '<div style="grid-column: 1 / -1; background:#fffbeb; border:1px solid #fde68a; border-radius:12px; padding:24px; text-align:center; color:#92400e;">' +
+        '<div style="font-weight:700; font-size:15px; margin-bottom:6px;"><i class="fas fa-triangle-exclamation"></i> Live Reference Rates Temporarily Unavailable</div>' +
+        '<div style="font-size:13.5px; margin-bottom:14px;">' + (reasonText || 'Could not reach the upstream ExchangeRate-API feed and no valid cached rates are stored in your browser. Unverified static fallback numbers are withheld.') + '</div>' +
+        '<button type="button" onclick="initLiveBoard()" style="background:#0f172a; color:#ffffff; border:none; border-radius:8px; padding:8px 16px; font-size:13px; font-weight:600; cursor:pointer;">Retry Feed</button>' +
+      '</div>';
+    }
+
     function initLiveBoard() {
       const badge = document.getElementById('boardStatusBadge');
       const text = document.getElementById('boardStatusText');
       const timeEl = document.getElementById('boardTimestamp');
+      const grid = document.getElementById('currencyBoardGrid');
+      let receivedFresh = false;
 
       function updateBoard(rates, info) {
-        if (info && info.isLive) {
-          badge.style.background = '#f0fdf4';
-          badge.style.color = '#166534';
-          badge.style.border = '1px solid #bbf7d0';
-          text.textContent = 'Daily Reference Rate Active';
-          timeEl.textContent = info.timeFormattedEn || 'Updated: Spot Active';
+        const cacheMeta = readBoardCacheMeta();
+        const rawTs = (info && info.rawTimestamp) || (cacheMeta && cacheMeta.rawTimestamp) || null;
+        const cacheTs = (cacheMeta && typeof cacheMeta.ts === 'number') ? cacheMeta.ts : null;
+        const isCacheExpired = cacheTs !== null ? (Date.now() - cacheTs >= 300000) : false;
+
+        if (info && info.isLive && rawTs) {
+          if (info.isFresh) {
+            receivedFresh = true;
+            badge.style.background = '#f0fdf4';
+            badge.style.color = '#166534';
+            badge.style.border = '1px solid #bbf7d0';
+            text.textContent = 'Daily Reference Rate Active (ExchangeRate-API)';
+            const localStr = cacheTs ? (' | Browser fetched: ' + formatLocalTimeLabel(cacheTs)) : '';
+            timeEl.textContent = 'Source update: ' + rawTs + localStr;
+          } else if (info.isCached && !isCacheExpired) {
+            badge.style.background = '#eff6ff';
+            badge.style.color = '#1e40af';
+            badge.style.border = '1px solid #bfdbfe';
+            text.textContent = 'Cached Reference Rate Active (5m Cache)';
+            timeEl.textContent = 'Source update: ' + rawTs + ' | Cached at: ' + formatLocalTimeLabel(cacheTs);
+          } else {
+            badge.style.background = '#fffbeb';
+            badge.style.color = '#92400e';
+            badge.style.border = '1px solid #fde68a';
+            text.textContent = 'Stale Cached Reference Rate (Refreshing...)';
+            timeEl.textContent = 'Last source update: ' + rawTs + ' (Cache expired at ' + formatLocalTimeLabel(cacheTs) + ')';
+            setTimeout(function() {
+              if (!receivedFresh) {
+                text.textContent = 'Cached Reference Rate (Upstream Refresh Unavailable)';
+                timeEl.textContent = 'Last source update: ' + rawTs + ' (Live refresh failed; showing last saved cache)';
+              }
+            }, 6000);
+          }
+          renderBoardCards(rates);
         } else {
-          badge.style.background = '#fffbeb';
-          badge.style.color = '#92400e';
-          badge.style.border = '1px solid #fde68a';
-          text.textContent = 'Reference Closing Rate';
-          timeEl.textContent = 'Reference Closing Rate';
+          renderUnavailableState(badge, text, timeEl, grid, 'Upstream exchange-rate data or payload validation failed and no valid cached feed is available.');
         }
-        renderBoardCards(rates);
       }
 
       if (window.DailyCalcRemittance && typeof window.DailyCalcRemittance.fetchRates === 'function') {
         window.DailyCalcRemittance.fetchRates(updateBoard);
       } else {
-        const fbRates = { USD: 1, SAR: 3.75, INR: 95.88, PKR: 277.00, BDT: 121.50, PHP: 58.70, NPR: 153.40, LKR: 302.50, EUR: 0.92, GBP: 0.78, AED: 3.6725, EGP: 49.30, CAD: 1.36 };
-        renderBoardCards(fbRates);
+        renderUnavailableState(badge, text, timeEl, grid, 'The exchange-rate provider script could not be loaded.');
       }
     }
 

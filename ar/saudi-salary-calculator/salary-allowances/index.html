@@ -100,7 +100,15 @@
           "name": "هل بدل النقل يخضع لخصم التأمينات الاجتماعية؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "لا، وفق نظام التأمينات الاجتماعية السعودي، يقتصر الأجر الخاضع للاشتراك على الراتب الأساسي وبدل السكن النقدي (أو السكن العيني المقدر براتب شهرين) ولا يدخل بدل النقل في وعاء الاشتراك."
+            "text": "لا، وفق نظام التأمينات الاجتماعية السعودي، يقتصر الأجر الخاضع للاشتراك على الراتب الأساسي وبدل السكن النقدي (أو السكن العيني المقدر براتب شهرين) ولا يدخل بدل النقل أو بدلات الهاتف والطعام في وعاء الاشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تدخل البدلات الثابتة في حساب مكافأة نهاية الخدمة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، بموجب المادتين 2 و84 من نظام العمل السعودي، تُحسب مكافأة نهاية الخدمة على أساس الأجر الفعلي الأخير الذي يشمل الراتب الأساسي والبدلات النقدية الثابتة والمنتظمة المنصوص عليها في العقد، بينما يجوز بموجب المادة 86 الاتفاق على استبعاد المبالغ المتغيرة أو غير المنتظمة كالعمولات."
           }
         }
         ]
@@ -743,6 +751,7 @@
     </div>
   </div>
 
+  <main>
   <div class="breadcrumbs-bar">
     <div class="container">
       <a href="/ar/">الرئيسية</a> <span>/</span>
@@ -761,7 +770,7 @@
     </div>
   </section>
 
-  <main class="container">
+  <div class="container">
     <div class="tool-layout">
       <div>
         <section class="calc-card">
@@ -812,28 +821,28 @@
               <div class="input-addon-badge">ر.س</div>
               <input type="number" id="alOther" class="calc-input" value="500" min="0" max="50000" step="50" placeholder="أدخل البدلات الأخرى (اختياري)" dir="ltr" inputmode="decimal">
             </div>
-            <small style="display:block; margin-top:6px; font-size:12px; color:#64748b; line-height:1.5;">لا تُدرج العمولات في هذا الحقل؛ تُحتسب ضمن الأجر الأساسي الخاضع للاشتراك وفقاً للأنظمة.</small>
+            <small style="display:block; margin-top:6px; font-size:12px; color:#64748b; line-height:1.5;">تُدرج هنا البدلات النقدية الثابتة المعفاة من التأمينات كبدل الهاتف والطعام؛ أما العمولات والمكافآت المتغيرة فتخضع لضوابط عقد العمل وأحكام التأمينات الاجتماعية والمادتين 2 و86 من نظام العمل ولا تُعامل تلقائياً كبدل ثابت.</small>
           </div>
 
           <div class="result-summary-box">
             <div class="result-row-top">
               <div>
                 <div class="result-label">إجمالي الراتب الشهري الشامل (Gross Salary)</div>
-                <div class="result-big-val" id="alGrossDisplay">8,100.00 SAR</div>
+                <div class="result-big-val" id="alGrossDisplay">9,950.00 ر.س</div>
               </div>
               <div class="result-rate-tag" id="alAnnualTag">
-                <i class="fas fa-shield-halved" style="color:#10b981;"></i> <span>خاضع للتأمينات: 7,500.00 SAR</span>
+                <i class="fas fa-calendar" style="color:#fbbf24;"></i> <span>السنوي: 119,400.00 ر.س</span>
               </div>
             </div>
 
             <div class="result-meta-grid">
               <div class="meta-box-inner">
                 <div class="meta-box-title">الأجر الخاضع للتأمينات (GOSI)</div>
-                <div class="meta-box-val" id="alGosiBaseVal">7,500.00 SAR</div>
+                <div class="meta-box-val" id="alGosiBaseVal">8,750.00 ر.س</div>
               </div>
               <div class="meta-box-inner">
                 <div class="meta-box-title">نسبة البدلات من الراتب الإجمالي</div>
-                <div class="meta-box-val" id="alGosiExemptVal">25.9% بدلات</div>
+                <div class="meta-box-val" id="alGosiExemptVal">29.6% من الإجمالي</div>
               </div>
             </div>
 
@@ -898,7 +907,7 @@
     <article class="content-article">
       <h2>دليل البدلات والمزايا الوظيفية في نظام العمل السعودي</h2>
       <p>
-        تُعد البدلات جزءاً أصيلاً من الأجر الشامل في المملكة العربية السعودية. وتنص المادة الثانية من نظام العمل على أن الأجر الفعلي يشمل الأجر الأساسي وجميع الزيادات والبدلات التي تُمنح للعامل لقاء العمل بموجب عقد العمل أو لائحة تنظيم العمل.
+        تُعد البدلات جزءاً أصيلاً من الأجر الشامل في المملكة العربية السعودية. وتنص المادة الثانية من نظام العمل على أن الأجر الفعلي يشمل الأجر الأساسي وجميع الزيادات والبدلات التي تُمنح للعامل لقاء العمل بموجب عقد العمل أو لائحة تنظيم العمل. وتُعد نسب مثل 25% للسكن أو 10% للنقل أمثلةً تعاقدية شائعة في سوق العمل وليست نسباً نظامية إلزامية موحدة على جميع المنشآت.
       </p>
 
       <h2>الأسئلة الشائعة حول بدلات الراتب</h2>
@@ -908,8 +917,22 @@
           <i class="fas fa-chevron-down"></i>
         </div>
         <div class="faq-answer" style="display:none;">
-          لا، وفق نظام التأمينات الاجتماعية السعودي، يقتصر الأجر الخاضع للاشتراك على الراتب الأساسي وبدل السكن النقدي (أو السكن العيني المقدر براتب شهرين) ولا يدخل بدل النقل في وعاء الاشتراك.
+          لا، وفق نظام التأمينات الاجتماعية السعودي، يقتصر الأجر الخاضع للاشتراك على الراتب الأساسي وبدل السكن النقدي (أو السكن العيني المقدر براتب شهرين) ولا يدخل بدل النقل أو بدلات الهاتف والطعام في وعاء الاشتراك.
         </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>هل تدخل البدلات الثابتة في حساب مكافأة نهاية الخدمة؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer" style="display:none;">
+          نعم، بموجب المادتين 2 و84 من نظام العمل السعودي، تُحسب مكافأة نهاية الخدمة على أساس الأجر الفعلي الأخير الذي يشمل الراتب الأساسي والبدلات النقدية الثابتة والمنتظمة المنصوص عليها في العقد، بينما يجوز بموجب المادة 86 الاتفاق على استبعاد المبالغ المتغيرة أو غير المنتظمة كالعمولات.
+        </div>
+      </div>
+
+      <div style="margin-top:36px; padding:18px; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; font-size:13px; color:#92400e;">
+        <strong><i class="fas fa-circle-info"></i> إخلاء مسؤولية مالية ونظامية:</strong>
+        الأرقام المعروضة تقديرات تخطيطية إرشادية بناءً على البيانات المدخلة. تُحدد بنود عقد العمل الموثق ولوائح الموارد البشرية الاستحقاق الفعلي لكل بدل. منصة DailyCalcHubs أداة معلوماتية مستقلة وليست جهة حكومية رسمية.
       </div>
     </article>
 
@@ -923,16 +946,17 @@
         <a href="/ar/saudi-salary-calculator/eosb/" class="related-link-card"><span><i class="fas fa-award" style="margin-left:8px;"></i>مكافأة نهاية الخدمة</span> <i class="fas fa-arrow-left"></i></a>
       </div>
     </div>
+  </div>
   </main>
 
   <script>
     function setAlHousing(pct) {
-      const basic = parseFloat(document.getElementById('alBasic').value) || 0;
+      const basic = Math.max(0, parseFloat(document.getElementById('alBasic').value) || 0);
       document.getElementById('alHousing').value = Math.round((basic * pct) / 100);
       recalcAl();
     }
     function setAlTransport(pct) {
-      const basic = parseFloat(document.getElementById('alBasic').value) || 0;
+      const basic = Math.max(0, parseFloat(document.getElementById('alBasic').value) || 0);
       if (pct > 50) {
         document.getElementById('alTransport').value = pct;
       } else {
@@ -942,18 +966,19 @@
     }
 
     function recalcAl() {
-      const basic = parseFloat(document.getElementById('alBasic').value) || 0;
-      const housing = parseFloat(document.getElementById('alHousing').value) || 0;
-      const transport = parseFloat(document.getElementById('alTransport').value) || 0;
-      const other = parseFloat(document.getElementById('alOther').value) || 0;
+      const basic = Math.max(0, parseFloat(document.getElementById('alBasic').value) || 0);
+      const housing = Math.max(0, parseFloat(document.getElementById('alHousing').value) || 0);
+      const transport = Math.max(0, parseFloat(document.getElementById('alTransport').value) || 0);
+      const other = Math.max(0, parseFloat(document.getElementById('alOther').value) || 0);
 
       const gross = basic + housing + transport + other;
+      const annual = gross * 12;
       const gosiWage = Math.min(45000, basic + housing);
       const totalAllowances = housing + transport + other;
       const allowancesPct = gross > 0 ? ((totalAllowances / gross) * 100) : 0;
 
       document.getElementById('alGrossDisplay').textContent = gross.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س';
-      document.getElementById('alAnnualTag').innerHTML = `<i class="fas fa-shield-halved" style="color:#10b981;"></i> <span>خاضع للتأمينات: ${gosiWage.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ر.س</span>`;
+      document.getElementById('alAnnualTag').innerHTML = `<i class="fas fa-calendar" style="color:#fbbf24;"></i> <span>السنوي: ${annual.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ر.س</span>`;
       document.getElementById('alGosiBaseVal').textContent = gosiWage.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س';
       document.getElementById('alGosiExemptVal').textContent = allowancesPct.toFixed(1) + '% من الإجمالي';
 

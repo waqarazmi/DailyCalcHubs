@@ -12,7 +12,7 @@
     })();
   </script>
   <title>حاسبة التأمينات الاجتماعية في السعودية 2026 | اشتراكات الموظف والمنشأة</title>
-  <meta name="description" content="احسب بدقة استقطاعات التأمينات الاجتماعية (GOSI) للموظف والمنشأة في السعودية لعام 2026. حساب فرع المعاشات وساند (9.75% للسعودي) ونسبة الأخطار المهنية.">
+  <meta name="description" content="احسب بدقة اشتراكات التأمينات الاجتماعية (GOSI) للموظف والمنشأة في السعودية لعام 2026: المشترك السعودي الحالي (9.75% / 11.75%)، والمنضم الجديد بعد 3 يوليو 2024 (10.75% / 12.75% في 2026)، والوافد (2% أخطار مهنية).">
   <link rel="canonical" href="https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/">
   <link rel="alternate" hreflang="ar" href="https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/">
   <link rel="alternate" hreflang="en" href="https://dailycalchubs.com/saudi-salary-calculator/gosi-calculator/">
@@ -78,10 +78,11 @@
       {
         "@type": "WebApplication",
         "name": "حاسبة التأمينات الاجتماعية في السعودية 2026",
+        "url": "https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "All",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SAR" },
-        "description": "حساب اشتراكات التأمينات الاجتماعية للمواطن والوافد وحصة صاحب العمل وساند وسقف 45,000 ريال."
+        "description": "حساب اشتراكات التأمينات الاجتماعية للمواطن الحالي والجديد بعد يوليو 2024 والوافد وحصة صاحب العمل وساند وسقف 45,000 ريال."
       },
       {
         "@type": "BreadcrumbList",
@@ -89,6 +90,27 @@
           { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://dailycalchubs.com/ar/" },
           { "@type": "ListItem", "position": 2, "name": "حاسبة الرواتب في السعودية", "item": "https://dailycalchubs.com/ar/saudi-salary-calculator/" },
           { "@type": "ListItem", "position": 3, "name": "حاسبة التأمينات الاجتماعية", "item": "https://dailycalchubs.com/ar/saudi-salary-calculator/gosi-calculator/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ما هو الحد الأقصى للأجر الخاضع لاشتراك التأمينات الاجتماعية في السعودية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "الحد الأقصى النظامي للأجر الخاضع لاستقطاعات التأمينات الاجتماعية في السعودية هو 45,000 ريال سعودي شهرياً (مجموع الراتب الأساسي + بدل السكن النقدي)، وما زاد عن هذا السقف لا يخضع للاشتراك وفق المادة 8 من نظام التأمينات الاجتماعية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما هو نظام ساند وكم نسبة استقطاعه؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ساند هو نظام التأمين ضد التعطل عن العمل للمواطنين السعوديين، وتبلغ نسبته الإجمالية 1.50% من الأجر الخاضع للاشتراك تُقسم بالتساوي بين الموظف السعودي (0.75%) وصاحب العمل (0.75%) لتوفير تعويض مالي عند التعطل لأسباب خارجة عن إرادة العامل."
+            }
+          }
         ]
       }
     ]
@@ -807,6 +829,7 @@
               <div class="meta-box-val" id="gosiCompVal">881.25 ر.س (11.75%)</div>
             </div>
           </div>
+          <div id="gosiFloorWarning" style="display:none; margin-top:12px; padding:10px 12px; background:#fffbeb; border:1px solid #fde68a; border-radius:8px; font-size:12.5px; line-height:1.5; color:#92400e;"></div>
           <div class="calc-action-bar">
             <button type="button" class="btn-action-print" onclick="dchPrintSummary(this)" aria-label="طباعة التقرير"><i class="fas fa-file-pdf"></i> <span>طباعة / حفظ التقرير (PDF)</span></button>
             <button type="button" class="btn-action-whatsapp" onclick="dchShareWhatsApp(this)" aria-label="مشاركة عبر واتساب"><i class="fab fa-whatsapp"></i> <span>مشاركة عبر واتساب</span></button>
@@ -851,8 +874,136 @@
       </ul>
       <h3>الوضع التأميني للموظف الوافد</h3>
       <p>لا يُسجل الموظف غير السعودي في فرع المعاشات أو ساند، وبالتالي <strong>لا يُستقطع أي مبلغ من راتب الموظف الوافد (0%)</strong>. يقتصر التزام صاحب العمل على سداد نسبة 2% عن فرع الأخطار المهنية.</p>
+      <h3>جدول مقارنة نسب اشتراكات التأمينات الاجتماعية (النظام السابق مقابل 2026 والوافد)</h3>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>فئة المشترك والفرع</th>
+              <th>النظام المطبّق</th>
+              <th>فرع المعاشات (موظف / منشأة)</th>
+              <th>ساند (موظف / منشأة)</th>
+              <th>أخطار مهنية (المنشأة)</th>
+              <th>الإجمالي (موظف / منشأة)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>سعودي مسجّل قبل 3 يوليو 2024</strong></td>
+              <td>النظام السابق (ثابت)</td>
+              <td>9.00% / 9.00%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td>9.75% / 11.75%</td>
+            </tr>
+            <tr style="background:#f5f3ff; font-weight:700;">
+              <td style="color:#6d28d9;"><strong>سعودي منضم جديد (السنة 3: 2026)</strong></td>
+              <td>النظام الجديد م/273</td>
+              <td>10.00% / 10.00%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td style="color:#6d28d9;">10.75% / 12.75%</td>
+            </tr>
+            <tr>
+              <td><strong>موظف غير سعودي (وافد)</strong></td>
+              <td>أخطار مهنية فقط</td>
+              <td>0.00% / 0.00%</td>
+              <td>0.00% / 0.00%</td>
+              <td>2.00%</td>
+              <td>0.00% / 2.00%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <div style="margin-top:14px; padding:12px 16px; background:#f8fafc; border:1px solid #e2e8f0; border-right:4px solid #7c3aed; border-radius:6px; font-size:13px; line-height:1.6; color:#475569;">
-        <strong>ملاحظة تطبيقية نظامية:</strong> تطبق نسب الاشتراكات الموضحة أعلاه (9.75% على الموظف و11.75% على المنشأة) على المشتركين السعوديين الحاليين المشمولين بنظام التأمينات الاجتماعية السابق. أما المنضمون الجدد لسوق العمل بعد يوليو 2024 بموجب نظام التأمينات الاجتماعية الجديد (المرسوم الملكي رقم (م/273))، فتخضع اشتراكات فرع المعاشات لديهم لجدول تدرج سنوي محدد من قِبل المؤسسة العامة للتأمينات الاجتماعية. ويبقى الموظفون غير السعوديين خاضعين حصراً لاشتراك فرع الأخطار المهنية بنسبة 2.00% يتحملها صاحب العمل بالكامل.
+        <strong>ملاحظة الحدود النظامية للأجر:</strong> يُحسب الاشتراك على أساس (الراتب الأساسي + بدل السكن النقدي، أو السكن العيني المقدر براتب شهرين). الحد الأقصى للأجر الخاضع للاشتراك هو <strong>45,000 ر.س شهرياً</strong> (المادة 8)، والحد الأدنى النظامي للاشتراك في فرع المعاشات للسعوديين هو <strong>1,500 ر.س شهرياً</strong> (بينما يبلغ الحد الأدنى لفرع الأخطار المهنية لغير السعوديين <strong>400 ر.س شهرياً</strong>). ولا ينطبق التدرج الجديد على المشتركين السعوديين الذين لديهم مدد اشتراك سابقة قبل 3 يوليو 2024.
+      </div>
+
+      <h3>جدول التدرج السنوي لاشتراكات المنضمين الجدد (2024–2028)</h3>
+      <p>
+        يوضح الجدول التالي الزيادة السنوية التدريجية في فرع المعاشات فقط للمشتركين السعوديين الجدد ممن ليس لديهم مدد اشتراك قبل 3 يوليو 2024 بموجب المرسوم الملكي رقم (م/273):
+      </p>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>السنة الانتقالية</th>
+              <th>فترة السريان</th>
+              <th>المعاشات (موظف / منشأة)</th>
+              <th>ساند (موظف / منشأة)</th>
+              <th>الأخطار المهنية</th>
+              <th>الإجمالي (موظف / منشأة)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>السنة الأولى</strong></td>
+              <td>3 يوليو 2024 – 30 يونيو 2025</td>
+              <td>9.00% / 9.00%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td>9.75% / 11.75%</td>
+            </tr>
+            <tr>
+              <td><strong>السنة الثانية</strong></td>
+              <td>1 يوليو 2025 – 30 يونيو 2026</td>
+              <td>9.50% / 9.50%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td>10.25% / 12.25%</td>
+            </tr>
+            <tr style="background:#f5f3ff; font-weight:700;">
+              <td style="color:#6d28d9;"><strong>السنة الثالثة (الحالية 2026)</strong></td>
+              <td>1 يوليو 2026 – 30 يونيو 2027</td>
+              <td>10.00% / 10.00%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td style="color:#6d28d9;">10.75% / 12.75%</td>
+            </tr>
+            <tr>
+              <td><strong>السنة الرابعة</strong></td>
+              <td>1 يوليو 2027 – 30 يونيو 2028</td>
+              <td>10.50% / 10.50%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td>11.25% / 13.25%</td>
+            </tr>
+            <tr>
+              <td><strong>السنة الخامسة وما بعدها</strong></td>
+              <td>من 1 يوليو 2028 فصاعداً</td>
+              <td>11.00% / 11.00%</td>
+              <td>0.75% / 0.75%</td>
+              <td>2.00%</td>
+              <td>11.75% / 13.75%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>الأسئلة الشائعة حول اشتراكات التأمينات الاجتماعية</h2>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>ما هو الحد الأقصى للأجر الخاضع لاشتراك التأمينات الاجتماعية في السعودية؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer" style="display:none;">
+          الحد الأقصى النظامي للأجر الخاضع لاستقطاعات التأمينات الاجتماعية في السعودية هو 45,000 ريال سعودي شهرياً (مجموع الراتب الأساسي + بدل السكن النقدي)، وما زاد عن هذا السقف لا يخضع للاشتراك وفق المادة 8 من نظام التأمينات الاجتماعية.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>ما هو نظام ساند وكم نسبة استقطاعه؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer" style="display:none;">
+          ساند هو نظام التأمين ضد التعطل عن العمل للمواطنين السعوديين، وتبلغ نسبته الإجمالية 1.50% من الأجر الخاضع للاشتراك تُقسم بالتساوي بين الموظف السعودي (0.75%) وصاحب العمل (0.75%) لتوفير تعويض مالي عند التعطل لأسباب خارجة عن إرادة العامل.
+        </div>
+      </div>
+
+      <div style="margin-top:36px; padding:18px; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; font-size:13px; color:#92400e;">
+        <strong><i class="fas fa-circle-info"></i> إخلاء مسؤولية نظامية ومالية:</strong>
+        تعتمد الحسابات المعروضة على معادلات المؤسسة العامة للتأمينات الاجتماعية السارية، مع إمكانية تطبيق حد أدنى نظامي عند تسجيل الأجور المنخفضة أو تصنيفات خاصة لبعض المنشآت. منصة DailyCalcHubs أداة معلوماتية مستقلة وليست جهة حكومية رسمية.
       </div>
     </div>
     <div class="related-tools-box">
@@ -897,6 +1048,19 @@
       document.getElementById('gosiRateTag').innerHTML = '<i class="fas fa-percent" style="color:#fbbf24;"></i> <span>' + (type === 'saudi' ? 'نسبة الموظف ' + empRatePct : 'نسبة المقيم 0%') + '</span>';
       document.getElementById('gosiBaseVal').textContent = base.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س' + (rawBase > window.DCH_CONSTANTS.GOSI_WAGE_CAP ? ' (الحد الأقصى)' : '');
       document.getElementById('gosiCompVal').textContent = totalComp.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س (' + compRatePct + ')';
+      const floorWarn = document.getElementById('gosiFloorWarning');
+      if (floorWarn) {
+        if (type === 'saudi' && rawBase > 0 && rawBase < 1500) {
+          floorWarn.style.display = 'block';
+          floorWarn.innerHTML = '<strong><i class="fas fa-triangle-exclamation"></i> تنبيه الحد الأدنى للاشتراك:</strong> الأجر الخاضع المدخل (' + rawBase.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س) أقل من الحد الأدنى النظامي للاشتراك في فرع المعاشات للسعوديين (<strong>1,500 ر.س شهرياً</strong>)، بينما يبلغ الحد الأدنى لغير السعوديين في فرع الأخطار المهنية 400 ر.س شهرياً. قد تطبق التأمينات الحد الأدنى النظامي عند الفوترة الفعلية.';
+        } else if (type === 'expat' && rawBase > 0 && rawBase < 400) {
+          floorWarn.style.display = 'block';
+          floorWarn.innerHTML = '<strong><i class="fas fa-triangle-exclamation"></i> تنبيه الحد الأدنى للاشتراك:</strong> الأجر الخاضع المدخل (' + rawBase.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ر.س) أقل من الحد الأدنى النظامي لفرع الأخطار المهنية لغير السعوديين (<strong>400 ر.س شهرياً</strong>)، بينما يبلغ الحد الأدنى لفرع المعاشات للسعوديين 1,500 ر.س شهرياً.';
+        } else {
+          floorWarn.style.display = 'none';
+          floorWarn.innerHTML = '';
+        }
+      }
       const tbody = document.getElementById('gosiTableBody');
       tbody.innerHTML = `
         <tr>

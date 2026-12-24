@@ -756,6 +756,7 @@
     </div>
   </div>
 
+  <main>
   <div class="breadcrumbs-bar">
     <div class="container">
       <a href="/ar/">الرئيسية</a> <span>/</span>
@@ -774,7 +775,7 @@
     </div>
   </section>
 
-  <main class="container">
+  <div class="container">
     <div class="tool-layout">
       <div>
         <section class="calc-card">
@@ -801,12 +802,13 @@
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="pkgStructure">هيكل توزيع الراتب المعمول به في العقد</label>
+            <label class="form-label" for="pkgStructure">هيكل توزيع الراتب (نسب استرشادية قابلة للتعديل بالعقد)</label>
             <select id="pkgStructure" class="calc-input" onchange="recalcBasic()">
-              <option value="standard_60_25_15" selected>الهيكل القياسي الشائع (60% أساسي، 25% سكن، 15% نقل)</option>
-              <option value="executive_70_20_10">هيكل تنفيذي وإداري (70% أساسي، 20% سكن، 10% نقل)</option>
-              <option value="minimal_50_35_15">هيكل البدلات المرتفعة (50% أساسي، 35% سكن، 15% نقل)</option>
-              <option value="flat_housing_basic">أساسي وسكن فقط (66.67% أساسي، 33.33% سكن - راتبان سنوياً)</option>
+              <option value="standard_60_25_15" selected>الهيكل القياسي الشائع (60% أساسي، 25% سكن، 15% نقل — مثال استرشادي)</option>
+              <option value="balanced_65_25_10">الهيكل المتوازن (65% أساسي، 25% سكن، 10% نقل — مثال استرشادي)</option>
+              <option value="executive_70_20_10">هيكل تنفيذي وإداري (70% أساسي، 20% سكن، 10% نقل — مثال استرشادي)</option>
+              <option value="minimal_50_35_15">هيكل البدلات المرتفعة (50% أساسي، 35% سكن، 15% نقل — مثال استرشادي)</option>
+              <option value="flat_housing_basic">أساسي وسكن فقط (66.67% أساسي، 33.33% سكن - راتبان سنوياً — مثال استرشادي)</option>
             </select>
           </div>
 
@@ -814,7 +816,7 @@
             <div class="result-row-top">
               <div>
                 <div class="result-label">الراتب الأساسي المحسوب (Basic Wage)</div>
-                <div class="result-big-val" id="basicResultDisplay">6,000.00 SAR</div>
+                <div class="result-big-val" id="basicResultDisplay">6,000.00 ر.س</div>
               </div>
               <div class="result-rate-tag" id="basicPctTag">
                 <i class="fas fa-check-circle" style="color:#10b981;"></i> <span>يمثل 60% من إجمالي الباقة</span>
@@ -824,11 +826,11 @@
             <div class="result-meta-grid">
               <div class="meta-box-inner">
                 <div class="meta-box-title">بدل السكن الشهري المقدر</div>
-                <div class="meta-box-val" id="basicHousingVal">2,500.00 SAR</div>
+                <div class="meta-box-val" id="basicHousingVal">2,500.00 ر.س</div>
               </div>
               <div class="meta-box-inner">
                 <div class="meta-box-title">بدل النقل والانتقال الشهري</div>
-                <div class="meta-box-val" id="basicTransportVal">1,500.00 SAR</div>
+                <div class="meta-box-val" id="basicTransportVal">1,500.00 ر.س</div>
               </div>
             </div>
 
@@ -893,7 +895,12 @@
     <article class="content-article">
       <h2>الفرق بين الراتب الأساسي والراتب الإجمالي في السعودية</h2>
       <p>
-        في سوق العمل السعودي وعقود منصة قوى، يتكون العرض الوظيفي عادة من باقة شاملة (Total Package). يتضمن هذا الإجمالي ثلاثة عناصر رئيسية: الراتب الأساسي (Basic)، وبدل السكن (Housing Allowance)، وبدل النقل (Transport Allowance).
+        في سوق العمل السعودي وعقود منصة قوى، يتكون العرض الوظيفي عادة من باقة شاملة (Total Package). يتضمن هذا الإجمالي غالباً الراتب الأساسي (Basic)، وبدل السكن (Housing Allowance)، وبدل النقل (Transport Allowance). وتُعد نسب التقسيم المعروضة في الحاسبة (مثل 60/25/15 أو 65/25/10) هياكل تعاقدية استرشادية شائعة وليست متطلباً قانونياً موحداً، كما أن إجمالي الباقة التعاقدي لا يساوي بالضرورة صافي الراتب المستلم بعد حسم اشتراكات التأمينات الاجتماعية عند انطباقها.
+      </p>
+
+      <h3>منهجية احتساب مكافئ أجر الساعة (الراتب الأساسي ÷ 240)</h3>
+      <p>
+        يعرض الجدول التوضيحي مكافئ أجر الساعة بالاعتماد على المعادلة التقديرية <code>الراتب الأساسي الشهري ÷ 240</code>، حيث يمثل الرقم <strong>240 ساعة</strong> افتراضاً توضيحياً شائعاً (<code>30 يوماً × 8 ساعات عمل يومياً</code> استناداً إلى الحد اليومي المعتاد في المادة 98 من نظام العمل، مع انخفاض ساعات العمل الفعلية للمسلمين إلى 6 ساعات يومياً خلال شهر رمضان). ولا يُعد القاسم 240 قاعدة نظامية إلزامية لكل العقود أو أنظمة المناوبات، كما يختلف أجر الساعة العادي عن استحقاق العمل الإضافي النظامي الذي يُحتسب بأجر الساعة مضافاً إليه 50% من الأجر الأساسي بموجب المادة 107.
       </p>
 
       <h2>الأسئلة الشائعة حول الراتب الأساسي</h2>
@@ -915,6 +922,10 @@
           لا يجوز تعديل بنود عقد العمل الموثق في منصة قوى أو إنقاص الأجر الأساسي إلا بموافقة كتابية صريحة من الموظف وفق نظام العمل السعودي.
         </div>
       </div>
+      <div style="margin-top:36px; padding:18px; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; font-size:13px; color:#92400e;">
+        <strong><i class="fas fa-circle-info"></i> إخلاء مسؤولية مالية ومهنية:</strong>
+        توضح الحسابات هياكل رواتب شائعة لأغراض التخطيط فقط. يُحدد عقد العمل الموثق عناصر الأجر الفعلية وساعات العمل المعتمدة بدقة. منصة DailyCalcHubs أداة معلوماتية مستقلة وليست جهة حكومية رسمية.
+      </div>
     </article>
 
     <div class="related-tools-box">
@@ -927,6 +938,7 @@
         <a href="/ar/saudi-salary-calculator/eosb/" class="related-link-card"><span><i class="fas fa-award" style="margin-left:8px;"></i>مكافأة نهاية الخدمة</span> <i class="fas fa-arrow-left"></i></a>
       </div>
     </div>
+  </div>
   </main>
 
   <script>
@@ -941,14 +953,18 @@
     }
 
     function recalcBasic() {
-      const total = parseFloat(document.getElementById('pkgTotal').value) || 0;
+      const total = Math.max(0, parseFloat(document.getElementById('pkgTotal').value) || 0);
       const struct = document.getElementById('pkgStructure').value;
 
       let basicPct = 0.60;
       let housingPct = 0.25;
       let transportPct = 0.15;
 
-      if (struct === 'executive_70_20_10') {
+      if (struct === 'balanced_65_25_10') {
+        basicPct = 0.65;
+        housingPct = 0.25;
+        transportPct = 0.10;
+      } else if (struct === 'executive_70_20_10') {
         basicPct = 0.70;
         housingPct = 0.20;
         transportPct = 0.10;
